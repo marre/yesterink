@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 import os
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -36,6 +37,18 @@ def https_url(value):
         return False
     p = urlsplit(value)
     return p.scheme == "https" and bool(p.hostname) and not p.username and not p.password
+
+def edition_day(edition_id):
+    # Legacy date-only editions sort before new runs on the same local date.
+    match = re.fullmatch(r"(\d{4}-\d{2}-\d{2})(?:--(\d{8}T\d{12}Z))?", edition_id)
+    require(match is not None, "Invalid edition ID")
+    day, stamp = match.groups()
+    require(date.fromisoformat(day).isoformat() == day, "Invalid edition date")
+    if stamp:
+        instant = datetime.strptime(stamp, "%Y%m%dT%H%M%S%fZ").replace(tzinfo=ZoneInfo("UTC"))
+        require(instant.astimezone(ZoneInfo("Europe/Stockholm")).date().isoformat() == day,
+                "Edition timestamp does not match local date")
+    return day
 
 def validate(b, day, styles):
     parsed = date.fromisoformat(day)
@@ -87,15 +100,16 @@ def publish(root=ROOT, today=None):
     editions = site / "editions"
     editions.mkdir(parents=True, exist_ok=True)
     for path in sorted(incoming.glob("*.json")):
-        day = path.stem
-        require(date.fromisoformat(day).isoformat() == day and day <= today, "Invalid/future edition date")
-        dest = editions / day
+        edition_id = path.stem
+        day = edition_day(edition_id)
+        require(day <= today, "Invalid/future edition date")
+        dest = editions / edition_id
         if dest.exists():
             continue
         brief = read_json(path)
         validate(brief, day, styles)
-        source = incoming / (day + ".png")
-        prompt_path = incoming / (day + ".prompt.txt")
+        source = incoming / (edition_id + ".png")
+        prompt_path = incoming / (edition_id + ".prompt.txt")
         if source.exists():
             require(prompt_path.exists(), "Supplied image requires actual prompt")
             data, model = source.read_bytes(), "supplied"
@@ -105,12 +119,12 @@ def publish(root=ROOT, today=None):
             prompt = image_prompt(brief)
             data, model = generate(prompt)
         else:
-            print(f"{day}: pending image; not published")
+            print(f"{edition_id}: pending image; not published")
             continue
         with Image.open(io.BytesIO(data)) as original:
             preview, frame = convert(original)
         with TemporaryDirectory(dir=editions) as staging:
-            staged = Path(staging) / day
+            staged = Path(staging) / edition_id
             staged.mkdir()
             preview.save(staged / "art.png", optimize=True)
             (staged / "frame.bin").write_bytes(frame)
@@ -118,10 +132,11 @@ def publish(root=ROOT, today=None):
             manifest = {"version": 1, "date": day, "width": WIDTH, "height": HEIGHT,
                         "grayscale_levels": 8, "format": "inkplate-gray4-v1", "size": len(frame),
                         "sha256": hashlib.sha256(frame).hexdigest(),
-                        "image": f"editions/{day}/frame.bin", "preview": f"editions/{day}/art.png"}
+                        "image": f"editions/{edition_id}/frame.bin", "preview": f"editions/{edition_id}/art.png",
+                        "edition_id": edition_id}
             write_json(staged / "edition.json", {**brief, "manifest": manifest, "image_model": model})
             staged.rename(dest)
-        print(f"{day}: complete")
+        print(f"{edition_id}: complete")
     archive = [read_json(p) for p in sorted(editions.glob("*/edition.json"), reverse=True)]
     write_json(site / "archive.json", archive)
     if archive:
