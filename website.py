@@ -11,7 +11,7 @@ def page(title, content, prefix=""):
 
 def edition(b, prefix="", latest=False):
     day = e(b["date"])
-    folder = prefix + "editions/" + day + "/"
+    folder = prefix + e(b["manifest"]["preview"].rsplit("/", 1)[0], quote=True) + "/"
     sources = "".join("<li><strong>" + e(n["headline"]) + "</strong><p>" + e(n["summary"]) + "</p>" +
         " · ".join(f'<a href="{e(url, quote=True)}" rel="noopener noreferrer">Källa {i}</a>' for i,url in enumerate(n["sources"],1)) + "</li>" for n in b["news"])
     freshness = f'<p id="freshness" data-date="{day}" hidden>En tidigare utgåva visas medan dagens bild väntar på publicering.</p><script src="{prefix}freshness.js" defer></script>' if latest else ""
@@ -32,8 +32,8 @@ def build_site(site: Path, archive):
     cards = []
     for b in archive:
         day = e(b["date"])
-        folder = "editions/" + day + "/"
+        folder = e(b["manifest"]["preview"].rsplit("/", 1)[0], quote=True) + "/"
         cards.append(f'<a class="edition" href="{folder}index.html"><img loading="lazy" width="1280" height="720" src="{folder}art.png" alt=""><time datetime="{day}">{e(b["date_label"])}</time><strong>{e(b["title"])}</strong></a>')
-        path = site / "editions" / b["date"] / "index.html"
+        path = site / b["manifest"]["preview"].rsplit("/", 1)[0] / "index.html"
         write(path, page(b["title"], edition(b, "../../"), "../../"))
     write(site / "archive.html", page("Arkiv", '<h1>Arkiv</h1><div class="gallery">' + "".join(cards) + "</div>" if cards else "<h1>Arkiv</h1><p>Inga utgåvor ännu.</p>"))
