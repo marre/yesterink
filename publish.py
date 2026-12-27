@@ -125,7 +125,17 @@ def publish(root=ROOT, today=None):
     archive = [read_json(p) for p in sorted(editions.glob("*/edition.json"), reverse=True)]
     write_json(site / "archive.json", archive)
     if archive:
-        write_json(site / "latest.json", archive[0]["manifest"])
+        latest = archive[0]["manifest"]
+        # Stable direct-download aliases are derived from the completed archive,
+        # not from incoming briefs. Validate before replacing either alias.
+        frame = (site / latest["image"]).read_bytes()
+        preview = (site / latest["preview"]).read_bytes()
+        require(len(frame) == WIDTH * HEIGHT // 2, "Wrong latest frame length")
+        require(hashlib.sha256(frame).hexdigest() == latest["sha256"],
+                "Latest frame checksum mismatch")
+        (site / "latest.bin").write_bytes(frame)
+        (site / "latest.png").write_bytes(preview)
+        write_json(site / "latest.json", latest)
     build_site(site, archive)
 
 if __name__ == "__main__":

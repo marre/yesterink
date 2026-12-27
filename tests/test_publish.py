@@ -31,6 +31,8 @@ class PublicationTests(unittest.TestCase):
             (root / "incoming" / (day+".json")).write_text(json.dumps(brief))
             publish(root, day)
             self.assertFalse((root / "site/latest.json").exists())
+            self.assertFalse((root / "site/latest.bin").exists())
+            self.assertFalse((root / "site/latest.png").exists())
             Image.new("L",(WIDTH,HEIGHT),255).save(root / "incoming" / (day+".png"))
             (root / "incoming" / (day+".prompt.txt")).write_text("Test prompt")
             publish(root, day)
@@ -38,9 +40,41 @@ class PublicationTests(unittest.TestCase):
             frame = (root / "site" / manifest["image"]).read_bytes()
             self.assertEqual(manifest["sha256"],hashlib.sha256(frame).hexdigest())
             self.assertEqual(frame,b"\xff"*460800)
+            self.assertEqual((root / "site/latest.bin").read_bytes(), frame)
+            preview = (root / "site" / manifest["preview"]).read_bytes()
+            self.assertEqual((root / "site/latest.png").read_bytes(), preview)
             self.assertIn("&lt;Test&gt;", (root/"site/index.html").read_text())
             self.assertTrue((root/"site/editions"/day/"index.html").exists())
             self.assertIn(day,(root/"site/archive.html").read_text())
             Image.new("L",(WIDTH,HEIGHT),0).save(root / "incoming" / (day+".png"))
             publish(root, day)
             self.assertEqual(frame,(root / "site" / manifest["image"]).read_bytes())
+
+            # A pending newer brief must not replace the completed aliases.
+            next_day = "2026-12-28"
+            brief["date"] = next_day
+            brief["date_label"] = "måndag 28 december 2026"
+            for item in brief["news"]:
+                item["event_date"] = day
+            (root / "incoming" / (next_day+".json")).write_text(json.dumps(brief))
+            publish(root, next_day)
+            self.assertEqual((root / "site/latest.bin").read_bytes(), frame)
+            self.assertEqual((root / "site/latest.png").read_bytes(), preview)
+            self.assertEqual(json.loads((root / "site/latest.json").read_text())["date"], day)
+            # Once the new edition completes, both aliases switch together.
+            Image.new("L", (WIDTH, HEIGHT), 0).save(root / "incoming" / (next_day+".png"))
+            (root / "incoming" / (next_day+".prompt.txt")).write_text("New prompt")
+            publish(root, next_day)
+            latest = json.loads((root / "site/latest.json").read_text())
+            self.assertEqual(latest["date"], next_day)
+            self.assertEqual((root / "site/latest.bin").read_bytes(), bytes(460800))
+            self.assertEqual((root / "site/latest.png").read_bytes(),
+                             (root / "site" / latest["preview"]).read_bytes())
+            self.assertEqual((root / "site" / manifest["image"]).read_bytes(), frame)
+            # Rebuild is idempotent and restores missing aliases.
+            (root / "site/latest.bin").unlink()
+            (root / "site/latest.png").unlink()
+            publish(root, next_day)
+            self.assertEqual((root / "site/latest.bin").read_bytes(), bytes(460800))
+            self.assertEqual((root / "site/latest.png").read_bytes(),
+                             (root / "site" / latest["preview"]).read_bytes())

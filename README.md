@@ -15,7 +15,13 @@ Optional separately billed fallback: add an Actions secret OPENAI_API_KEY and se
 Enable Pages under **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run Publish. The workflow deploys its own artifact after persisting each edition, avoiding the restriction on Pages builds triggered by GITHUB_TOKEN commits. Default branch must accept workflow commits.
 
 ## Inkplate
-Fetch https://raw.githubusercontent.com/marre/yesterink/main/site/latest.json (or https://marre.github.io/yesterink/latest.json). Resolve its relative image path against the manifest URL. Check byte count and SHA-256 before refresh. Skip unchanged dates; retain the old image on error.
+Direct download (no manifest round trip): [latest.bin](https://marre.github.io/yesterink/latest.bin) or [raw GitHub mirror](https://raw.githubusercontent.com/marre/yesterink/main/site/latest.bin). For ordinary image viewers: [latest.png](https://marre.github.io/yesterink/latest.png).
+
+The stable files are byte-for-byte copies of the latest completed edition, updated in the same publication as the archive. They are absent before the first completed edition and never replaced by a pending brief or placeholder. They may therefore still show an earlier day if publication is delayed.
+
+Clients can use a conditional GET with If-None-Match when the host supplies an ETag. Treat 304 as unchanged only if the validator belongs to a successfully displayed image from the same URL. On 200, validate TLS and require exactly 460800 decoded response bytes before display; save a new validator only after successful refresh. Without a usable ETag, a locally computed image hash can suppress redundant refreshes. Do not rely on a particular hosting provider's ETag or cache behavior without testing it.
+
+The optional [latest.json](https://marre.github.io/yesterink/latest.json) manifest remains supported for consumers that need edition dates or independent SHA-256 verification. Resolve its relative image path against the manifest URL.
 
 Format inkplate-gray4-v1: 1280×720, 460800 bytes, rows top to bottom, no padding, left pixel high nibble, black 0 and white 15. Eight physical shades encoded as 0,2,4,6,9,11,13,15. Compatible with [Inkplate 5 Gen 2 BSP](https://github.com/marre/inkplate5v2-rs/blob/main/src/framebuffer.rs).
 
