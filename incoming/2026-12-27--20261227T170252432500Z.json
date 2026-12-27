@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-27",
+  "date_label": "Söndag 27 december 2026",
+  "weather": {
+    "text": "Stockholm · 7 °C · Regnskurar",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/Vasastaden/2664740"
+  },
+  "title": "Ljus i annandagens skuggor",
+  "story": "Annandagen rymde både vinterns folkfester och en påminnelse om hur skör tryggheten är. I Sverige samlades bandypubliken till derby, medan karusellerna började snurra i Paris. Julvapenvilan i Ukraina tog slut och i Nigeria förvandlades en julutdelning till sorg. Dagens regnvåta torg blir en bild av dessa kontraster.",
+  "styles": [
+    "Impressionism",
+    "Film noir"
+  ],
+  "news": [
+    {
+      "headline": "Villa vann annandagsderbyt",
+      "summary": "Villa Lidköpings damlag besegrade IFK Vänersborg med 4–1 och tog tillfälligt över serieledningen.",
+      "event_date": "2026-12-26",
+      "sources": [
+        "https://vlbk.se/2026/12/26/derbyseger-i-annandagsbandyn/",
+        "https://www.sverigesradio.se/nyheter/senaste-nytt"
+      ]
+    },
+    {
+      "headline": "Kiev attackerades efter julvapenvilan",
+      "summary": "Ryska angrepp återupptogs mot Ukrainas huvudstad efter julens tillfälliga vapenvila. Delar av staden drabbades av avbrott i el, vatten och värme.",
+      "event_date": "2026-12-26",
+      "sources": [
+        "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+        "https://www.svd.se/a/oM6bKK/ryska-attacker-mot-kiev-efter-vapenvilan"
+      ]
+    },
+    {
+      "headline": "Sorg vid julutdelning i Nigeria",
+      "summary": "En folkträngsel vid en julutdelning i Bauchi i nordöstra Nigeria fick dödlig utgång och arrangemanget avbröts.",
+      "event_date": "2026-12-26",
+      "sources": [
+        "https://apnews.com/article/687c1dbfe11a9c975ba1b5fa7f575d1b",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/christmas-crowd-crush-kills-at-least-20-in-northern-nigeria-governor-says"
+      ]
+    },
+    {
+      "headline": "Historiska karuseller öppnade i Paris",
+      "summary": "Festival du Merveilleux inleddes på nöjeshistoriska museet i Paris, som firar trettio år i Pavillons de Bercy.",
+      "event_date": "2026-12-26",
+      "sources": [
+        "https://arts-in-the-city.com/en/275482-festival-du-merveilleux-2026-au-musee-des-arts-forains-pavillons-de-bercy",
+        "https://www.youtube.com/watch?v=QJnpmbihJns"
+      ]
+    }
+  ]
+}
