@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "date": "2026-12-27",
+    "date_label": "Söndag 27 december 2026",
+    "weather": {
+      "text": "Stockholm · +7 °C · Lätta regnskurar",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+    },
+    "title": "När julfriden skingras",
+    "story": "Julhelgens stillhet bryts av vardagens rörelse. Medan svenska butiker fylls och Juniorkronorna möter motstånd på isen, återvänder kriget till Kyiv efter vapenvilan och kampen mot ebola i Kongo blir allt svårare.",
+    "styles": [
+      "Gothic illustration",
+      "Ink wash"
+    ],
+    "news": [
+      {
+        "headline": "Reaskyltar tar över efter jul",
+        "summary": "På annandagen var mellandagsrean igång. En undersökning från Prisjakt visar att ungefär hälften av svenskarna planerar att handla under rean.",
+        "event_date": "2026-12-26",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/vast/mellandagsrean-ar-igang-varannan-svensk-planerar-att-handla",
+          "https://omni.se/varannan-mellandagshandlar-men-black-friday-storre/a/z0rJa9"
+        ]
+      },
+      {
+        "headline": "Tung premiär för Juniorkronorna",
+        "summary": "Sverige mötte Finland i junior-VM i Kanada på annandagskvällen. De regerande mästarna förlorade premiärmatchen med 2–5.",
+        "event_date": "2026-12-26",
+        "sources": [
+          "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander?inlagg=5d29ef9870a6368e7be3ad1b952f576d&mobilmeny=1",
+          "https://omni.se/trots-dromminut-sverige-overkort-i-jvm-premiaren/a/Qrxzgx"
+        ]
+      },
+      {
+        "headline": "Kyiv under angrepp efter julvapenvilan",
+        "summary": "Ryska robotangrepp drabbade Ukrainas huvudstad natten mot annandagen sedan den två dagar långa julvapenvilan löpt ut. Ukrainska myndigheter rapporterade döda och skadade.",
+        "event_date": "2026-12-26",
+        "sources": [
+          "https://www.local10.com/news/world/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1/",
+          "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+        ]
+      },
+      {
+        "headline": "Ebolaepidemin i Kongo når ny dyster gräns",
+        "summary": "På lördagen visade nya myndighetssiffror att fler än 7 000 människor avlidit i ebolautbrottet i Demokratiska republiken Kongo. Nära 14 000 fall hade bekräftats i åtta provinser.",
+        "event_date": "2026-12-26",
+        "sources": [
+          "https://theprint.in/world/congo-says-ebola-outbreak-death-toll-tops-7000/3136957/",
+          "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-27",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "5e45386f9e8b78c0b240188b9505cf358d239d9f11c3fbdead48f001ffa12b69",
+      "image": "editions/2026-12-27/frame.bin",
+      "preview": "editions/2026-12-27/art.png"
+    },
+    "image_model": "supplied"
+  }
+]

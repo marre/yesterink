@@ -1,0 +1,14 @@
+Yesterink native image generation — 2026-12-27
+Generation ID: 3e9e1390-5df0-4554-9207-8c9f272efaa7
+
+Provenance: native ChatGPT image generation derives its instructions from conversation context. The exact internal expanded prompt is not exposed (the returned prompt metadata is empty). The following records the actual available generation directions and the supplied editorial inputs, not a claimed verbatim copy of that internal prompt.
+
+Actual authored direction immediately preceding generation:
+The existing brief is titled “När julfriden skingras”. I’ll use Gothic architectural forms and atmospheric ink wash to unite the four news stories. The artwork must include “Söndag 27 december 2026” and “Stockholm · +7 °C · Lätta regnskurar” as legible details within the scene, not in a banner or panel. Landscape 16:9, monochrome, designed for the eight-shade Inkplate.
+
+Editorial inputs: incoming/2026-12-27.json (unchanged); editorial.md and styles.txt on main. Gothic illustration × Ink wash. News: Swedish post-Christmas sales, Sweden's 2–5 loss to Finland in the junior ice hockey championship opener, attacks on Kyiv after the Christmas ceasefire, and the Ebola outbreak in the Democratic Republic of the Congo.
+
+Generation description exposed by the image tool:
+A dramatic monochrome ink-wash illustration blends gothic woodcut textures, rain, smoke, and sharp silhouettes into a single narrative landscape: a ruined city, cathedral arch, reflective shopping street, ice hockey confrontation, and humanitarian epidemic camp. Hand-lettered Swedish text reads “Söndag 27 december 2026,” “REA,” “Stockholm · +7 °C · Lätta regnskurar,” and “När julfriden skingras,” while detailed figures show winter shoppers, defeated Swedish and celebrating Finnish hockey players, and a masked medical worker writing beside tents beneath storm-darkened skies.
+
+Postprocessing: original native PNG (1672 × 941) converted to monochrome, fitted to 1280 × 720 with Lanczos, rounded to the eight display luminance levels, and losslessly saved as PNG. Verified Git blob SHA: c5c2dc9829aaf211800c9401f5b30511f8a6ab18. SHA-256: 9cd28737e2b8b02ba1a75832d48259da15831a719b1f341412deb45540288217.
