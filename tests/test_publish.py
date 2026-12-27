@@ -78,3 +78,46 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual((root / "site/latest.bin").read_bytes(), bytes(460800))
             self.assertEqual((root / "site/latest.png").read_bytes(),
                              (root / "site" / latest["preview"]).read_bytes())
+
+    def test_multiple_editions_same_day(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ, {"ENABLE_PAID_IMAGE_API": "false"}):
+            root = Path(tmp)
+            incoming = root / "incoming"
+            incoming.mkdir()
+            (root / "styles.txt").write_text("A\nB\n")
+            day = "2026-12-27"
+            brief = {"date":day,"date_label":"söndag 27 december 2026","title":"Test","story":"Test",
+                     "weather":{"text":"Stockholm","source":"https://example.org"},
+                     "styles":["A","B"],"news":[{"headline":"Test","summary":"Test","event_date":"2026-12-26","sources":["https://example.org"]}]*3}
+            first = day + "--20261227T030000000000Z"
+            second = day + "--20261227T120000000000Z"
+            def supply(edition_id, level=None):
+                (incoming / (edition_id+".json")).write_text(json.dumps(brief))
+                if level is not None:
+                    Image.new("L", (WIDTH, HEIGHT), level).save(incoming / (edition_id+".png"))
+                    (incoming / (edition_id+".prompt.txt")).write_text("Prompt "+edition_id)
+            supply(day, 255)
+            supply(first, 255)
+            supply(second)
+            publish(root, day)
+            site = root / "site"
+            first_frame = site / "editions" / first / "frame.bin"
+            self.assertEqual(json.loads((site / "latest.json").read_text())["edition_id"], first)
+            self.assertEqual(first_frame.read_bytes(), b"\xff"*460800)
+            supply(second, 0)
+            publish(root, day)
+            archive = json.loads((site / "archive.json").read_text())
+            self.assertEqual([a["manifest"]["edition_id"] for a in archive], [second, first, day])
+            self.assertEqual((site / "latest.bin").read_bytes(), bytes(460800))
+            self.assertEqual((site / "latest.png").read_bytes(), (site / "editions" / second / "art.png").read_bytes())
+            self.assertEqual(first_frame.read_bytes(), b"\xff"*460800)
+            for edition_id in (day, first, second):
+                folder = site / "editions" / edition_id
+                self.assertTrue((folder / "index.html").exists())
+                self.assertIn("editions/"+edition_id+"/index.html", (site / "archive.html").read_text())
+            self.assertIn("editions/"+second+"/art.png", (site / "index.html").read_text())
+            self.assertIn("../../editions/"+second+"/art.png", (site / "editions" / second / "index.html").read_text())
+            supply(first, 0)
+            publish(root, day)
+            self.assertEqual(first_frame.read_bytes(), b"\xff"*460800)
+            self.assertEqual(json.loads((site / "latest.json").read_text())["edition_id"], second)
