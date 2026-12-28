@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 4 °C · Mulet",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+  },
+  "title": "Flöden och vägval",
+  "story": "En stad i miniatyr binder samman spår av smitta, handelns osäkra flöden och ett nytt politiskt vägval. I de vinklade formerna möts tre olika sätt att försöka förstå och styra samhällets utveckling.",
+  "styles": [
+    "Cubism",
+    "Diorama"
+  ],
+  "news": [
+    {
+      "headline": "Nytt besked om smittövervakningen",
+      "summary": "Regeringen meddelade att Folkhälsomyndigheten får fortsatt uppdrag att övervaka smittspridning under 2027, med möjlighet att fortsätta avloppsmätningar.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svd.se/a/yz7djx/regeringen-vander-om-provtagning-i-avloppsvatten",
+        "https://omni.se/vandning-virusmatningar-i-avloppsvatten-fortsatter/a/4EzkdE"
+      ]
+    },
+    {
+      "headline": "Kina slutför handelsutredningar",
+      "summary": "Kinas handelsministerium sade att två utredningar om amerikanska handelshinder var färdiga, men avvaktade med att offentliggöra slutsatserna.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+        "https://english.scio.gov.cn/pressroom/2026-12/28/content_118829817.html"
+      ]
+    },
+    {
+      "headline": "Serbien väljer president",
+      "summary": "Serbien höll presidentval med tre kandidater. Student­rörelsens kandidat Radomir Saičić gick mot en klar seger enligt de tidiga resultaten.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.srbija.gov.rs/vest/en/292560/serbia-holds-presidential-elections-today.php",
+        "https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-28",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "56c8fc3b462ab5800406182373db5d60454e1eae53ed8cb58946c748a36562fd",
+    "image": "editions/2026-12-28--20261228T212725683000Z/frame.bin",
+    "preview": "editions/2026-12-28--20261228T212725683000Z/art.png",
+    "edition_id": "2026-12-28--20261228T212725683000Z"
+  },
+  "image_model": "supplied"
+}
