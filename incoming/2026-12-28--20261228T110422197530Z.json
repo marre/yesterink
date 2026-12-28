@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 3–5 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Rötter över sprickan",
+  "story": "I ett växthus av glas och regn möts sorg, demokratins spirande hopp, diplomatiska försök att överbrygga konflikter och teknikens nya gränser.",
+  "styles": [
+    "Magical realism",
+    "Victorian scientific illustration"
+  ],
+  "news": [
+    {
+      "headline": "Sorg i Tallkrogen",
+      "summary": "Två personer avled efter en skjutning i södra Stockholm. Händelsen utreds som mord.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/",
+        "https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm"
+      ]
+    },
+    {
+      "headline": "Studentrörelsens kandidat utropar valseger",
+      "summary": "Radomir Saicic förklarade sig som segrare i Serbiens presidentval efter preliminära resultat.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/",
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      ]
+    },
+    {
+      "headline": "Sex länder manar till återhållsamhet vid Sudans gräns",
+      "summary": "Turkiet, Egypten, Kuwait, Pakistan, Qatar och Saudiarabien uttryckte i ett gemensamt uttalande oro över utvecklingen vid Sudans östra gräns och efterlyste samarbete för att motverka en eskalering.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.mfa.gov.tr/joint-statement-27-december-2026.en.mfa",
+        "https://www.arabnews.com/middle-east/6-nations-warn-of-escalation-after-armed-incursion-on-sudans-eastern-border-3017958"
+      ]
+    },
+    {
+      "headline": "Trump låter chiprestriktioner bli lag",
+      "summary": "USA:s president uppgav att han låter lagförslaget om skärpta exportkontroller för avancerade AI-chip träda i kraft utan sin underskrift.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+        "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+      ]
+    }
+  ]
+}
