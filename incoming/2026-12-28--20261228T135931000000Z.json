@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 3–5 °C · lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Strömmen och rösten",
+  "story": "Vid en regnvåt kust möts väntan på elektricitet, medborgarnas väg till valurnan och idrottens rörelse. Tre skilda uttryck för ett samhälle som söker sin nästa riktning.",
+  "styles": [
+    "Linocut",
+    "Persian miniature painting"
+  ],
+  "news": [
+    {
+      "headline": "Ringhals får vänta ytterligare",
+      "summary": "Den 27 december kom beskedet att reaktor 3 väntas återgå i drift den 30 december i stället för den 28.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas",
+        "https://www.svk.se/om-kraftsystemet/kraftsystemdata/information-fran-driften/"
+      ]
+    },
+    {
+      "headline": "Serbien väljer president",
+      "summary": "Presidentvalet hölls på söndagen. Enligt opinionsinstitutet Crta pekade preliminära uppgifter mot seger för Radomir Saicic, medan huvudoppositionspartiet bojkottade valet.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/",
+        "https://www.marketscreener.com/news/serbia-s-saicic-set-to-win-presidential-vote-pollster-ce7959dbdc8af02d"
+      ]
+    },
+    {
+      "headline": "Juniorkronorna vinner mot Slovakien",
+      "summary": "Sverige vann söndagens JVM-match med 5–2 mot Slovakien.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.nhl.com/news/topic/world-junior-championship/world-junior-championship-2027-schedule-results-television-tv"
+      ]
+    }
+  ]
+}
