@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 4–5 °C · lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Mellan ljus och skugga",
+  "story": "En mörk kraftstation, en urna och minnesljus möts i ett regnvått landskap där väntan, medborgarnas röst och sorg får varsin plats.",
+  "styles": [
+    "Charcoal drawing",
+    "Paper cutting"
+  ],
+  "news": [
+    {
+      "headline": "Ringhals får vänta",
+      "summary": "Återstarten av reaktor tre flyttades fram till den 30 december eftersom testerna tar längre tid.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas",
+        "https://efn.se/aterstarten-av-ringhals-3-blir-forsenad"
+      ]
+    },
+    {
+      "headline": "Serbien röstar",
+      "summary": "Presidentval hölls och Studentlistan utropade sin kandidat till segrare på söndagskvällen.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338",
+        "https://www.tv4.se/arkiv"
+      ]
+    },
+    {
+      "headline": "Sorg i Tallkrogen",
+      "summary": "En dödlig skjutning i södra Stockholm ledde till en mordutredning och två personer anhölls.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.aklagare.se/for-media/pressmeddelanden/2026/december/",
+        "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-december-08y9vb"
+      ]
+    }
+  ]
+}
