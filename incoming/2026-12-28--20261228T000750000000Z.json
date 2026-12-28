@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 3–5 °C · lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Mellan regndropparna",
+  "story": "En regnvåt gata blir en bild av samhällets skilda sätt att söka trygghet: sorg i Stockholm, fortsatt smittövervakning, ett serbiskt presidentval och kampen om avancerade datorchip.",
+  "styles": [
+    "Black-and-white manga",
+    "Pointillism"
+  ],
+  "news": [
+    {
+      "headline": "Sorg i Tallkrogen",
+      "summary": "Två personer sköts ihjäl i södra Stockholm under natten till söndagen. En av dem var civilanställd inom polisen.",
+      "sources": [
+        "https://www.svt.se/nyheter/inrikes/27-december-nattens-nyheter-8yvhfb",
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338"
+      ],
+      "event_date": "2026-12-27"
+    },
+    {
+      "headline": "Smittövervakningen får fortsätta",
+      "summary": "Regeringen meddelade att övervakning av smittämnen i avloppsvatten får fortsätta under 2027 efter kritik mot planerna att avsluta den.",
+      "sources": [
+        "https://www.svd.se/a/yz7djx/regeringen-vander-om-provtagning-i-avloppsvatten"
+      ],
+      "event_date": "2026-12-27"
+    },
+    {
+      "headline": "Presidentval i Serbien",
+      "summary": "Serbien höll presidentval på söndagen. Enligt opinionsinstitutet Crta såg den studentstödda Radomir Saicic ut att vinna; den största oppositionella kraften bojkottade valet.",
+      "sources": [
+        "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/",
+        "https://www.lemonde.fr/en/international/article/2026/12/27/serbia-s-presidential-election-marks-first-test-for-student-movement_6813952_4.html"
+      ],
+      "event_date": "2026-12-27"
+    },
+    {
+      "headline": "USA:s chiprestriktioner",
+      "summary": "Donald Trump meddelade att han avser låta lagförslaget om skärpt exportkontroll för avancerade AI-chip träda i kraft utan sin underskrift.",
+      "sources": [
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+      ],
+      "event_date": "2026-12-27"
+    }
+  ]
+}
