@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 4–5 °C · mulet",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Mellan gränser och röster",
+  "story": "En hamn förenar nordisk oro, demokratins vardag och omsorgen om människors hälsa. Tre olika uttryck för ett samhälle som försöker värna sin framtid.",
+  "styles": [
+    "Stencil art",
+    "Japanese woodcut"
+  ],
+  "news": [
+    {
+      "headline": "Sverige kräver ryska svar",
+      "summary": "Utrikesministern krävde på söndagen en förklaring från Ryssland efter robotincidenten i Finland.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://omni.se/busch-vi-kraver-svar-av-rysslands-ambassador/a/53nK1W",
+        "https://www.tv4.se/arkiv?utf8=%E2%9C%93"
+      ]
+    },
+    {
+      "headline": "Serbisk valdag",
+      "summary": "Serbien höll presidentval på söndagen. Studentlistan uppgav på kvällen att dess kandidat hade segrat; uppgiften är inte ett slutligt valresultat.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338",
+        "https://www.tv4.se/arkiv?utf8=%E2%9C%93"
+      ]
+    },
+    {
+      "headline": "Nytt besked om avloppsprov",
+      "summary": "Regeringen lämnade på söndagen nya besked om provtagningen av avloppsvatten, som tidigare skulle upphöra vid årsskiftet.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338"
+      ]
+    }
+  ]
+}
