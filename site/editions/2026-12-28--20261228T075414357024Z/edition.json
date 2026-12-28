@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · +5 °C · Lätta regnskurar",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+  },
+  "title": "Världen bakom glaset",
+  "story": "Två släckta fönster i en Stockholmsförort, en valurna som öppnar en politisk väg i Serbien och ett mikrochip vars ledningsbanor möter en ny handelsgräns. I decemberregnet speglas en värld där sorg, hopp och kontroll ryms i samma stadsbild.",
+  "styles": [
+    "German expressionism",
+    "Surrealism"
+  ],
+  "news": [
+    {
+      "headline": "Sorg i Tallkrogen",
+      "summary": "Två människor dödades i en skjutning i södra Stockholm på söndagen. Två personer anhölls.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-december-08y9vb",
+        "https://www.svd.se/a/dJmamw/tva-doda-efter-skjutning-i-sodra-stockholm"
+      ]
+    },
+    {
+      "headline": "Studentstödd kandidat mot seger i Serbien",
+      "summary": "Radomir Saicic gick enligt söndagens prognoser mot en tydlig seger i presidentvalet, med stöd från den studentledda rörelsen.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/",
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+      ]
+    },
+    {
+      "headline": "Nya gränser för AI-tekniken",
+      "summary": "Donald Trump meddelade på söndagen att lagstiftningen om skärpta exportkontroller för avancerade AI-kretsar får träda i kraft utan hans underskrift.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+        "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-28",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "d300c3d0bcbf4182e0801dac9882c75441e89259e512b918b7652487e490f152",
+    "image": "editions/2026-12-28--20261228T075414357024Z/frame.bin",
+    "preview": "editions/2026-12-28--20261228T075414357024Z/art.png",
+    "edition_id": "2026-12-28--20261228T075414357024Z"
+  },
+  "image_model": "supplied"
+}
