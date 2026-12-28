@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 3–5 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Mellan öppna dörrar och slutna kuvert",
+  "story": "En värld där demokratiska förhoppningar möter handelskonflikter, tekniska maktmedel och mänsklig sorg.",
+  "styles": [
+    "Editorial satire",
+    "Pencil drawing"
+  ],
+  "news": [
+    {
+      "headline": "Sorg efter dubbelmord i Tallkrogen",
+      "summary": "Två personer miste livet i Tallkrogen i Stockholm. Polisen utreder händelsen som mord.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://polisen.se/aktuellt/handelser/2026/december/27/27-december-03.17-morddrap-stockholm/",
+        "https://www.svd.se/a/dJmamw/tva-doda-efter-skjutning-i-sodra-stockholm"
+      ]
+    },
+    {
+      "headline": "Studentstödd kandidat utropar seger i Serbien",
+      "summary": "Radomir Saicic förklarade sig som segrare i presidentvalet efter att preliminära resultat pekat på ett tydligt övertag.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+        "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+      ]
+    },
+    {
+      "headline": "Kina håller handelsbesked inne",
+      "summary": "Kinas handelsministerium meddelade att två utredningar om amerikanska handelshinder avslutats, men resultaten offentliggjordes inte.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://english.scio.gov.cn/pressroom/2026-12/28/content_118829817.html",
+        "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/"
+      ]
+    },
+    {
+      "headline": "Amerikanska chipregler går vidare",
+      "summary": "Donald Trump meddelade att nya exportrestriktioner för avancerade datorchip får träda i kraft utan hans underskrift.",
+      "event_date": "2026-12-27",
+      "sources": [
+        "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+      ]
+    }
+  ]
+}
