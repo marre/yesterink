@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-28",
+  "date_label": "Måndag 28 december 2026",
+  "weather": {
+    "text": "Stockholm · 4–5 °C · mulet",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Vattnets tysta vittnen",
+  "story": "Vid ett gemensamt vatten möts sorg, omsorg om folkhälsan och demokratins vardag. Tre skilda händelser får plats i ett stilla vinterlandskap.",
+  "styles": [
+    "Linocut",
+    "Chinese ink painting"
+  ],
+  "news": [
+    {
+      "headline": "Sorg i Tallkrogen",
+      "summary": "Två människor miste livet vid en skjutning i södra Stockholm på söndagen. Två personer anhölls.",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-27-december-08y9vb",
+        "https://www.svd.se/a/dJmamw/tva-doda-efter-skjutning-i-sodra-stockholm"
+      ],
+      "event_date": "2026-12-27"
+    },
+    {
+      "headline": "Fortsatt provtagning av avloppsvatten",
+      "summary": "Regeringen lämnade på söndagen nya besked om provtagningen som annars skulle upphöra vid årsskiftet.",
+      "sources": [
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338"
+      ],
+      "event_date": "2026-12-27"
+    },
+    {
+      "headline": "Serbien väljer president",
+      "summary": "Serbiska väljare gick till vallokalerna på söndagen. Studentlistan uppgav på kvällen att dess kandidat vunnit; uppgiften är inte ett slutligt valresultat.",
+      "sources": [
+        "https://www.tv4.se/arkiv",
+        "https://www.svd.se/i/7e5a74a3-1e1b-46df-ae93-0b5131136338"
+      ],
+      "event_date": "2026-12-27"
+    }
+  ]
+}
