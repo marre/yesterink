@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-29",
+  "date_label": "Tisdag 29 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mest klart",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "När vardagen stannar upp",
+  "story": "Genom ett kaféfönster ser vi en gata där resor, digitala tjänster och trygghet utmanas. Små mänskliga möten blir bildens ljuspunkter.",
+  "styles": [
+    "Pointillism",
+    "Graphic novel"
+  ],
+  "news": [
+    {
+      "headline": "Trygghetsskapande insatser i Tallkrogen",
+      "summary": "Polis och Röda korset fanns på plats i Tallkrogen på måndagen efter helgens dödliga våld för att ge stöd åt boende.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-december-smh0js"
+      ]
+    },
+    {
+      "headline": "Banktjänster återställdes efter nya störningar",
+      "summary": "Standard Chartereds digitala banktjänster drabbades av månadens andra avbrott på måndagen. Banken återställde tjänsterna och uppgav att störningen inte bedömdes bero på en cyberattack.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/"
+      ]
+    },
+    {
+      "headline": "Hårt vinteroväder i östra USA",
+      "summary": "Måndagens kraftiga storm med regn, snö och vind ledde till elavbrott och besvärliga resförhållanden i flera delstater.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b",
+        "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+      ]
+    }
+  ]
+}
