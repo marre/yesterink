@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-29",
+    "date_label": "Tisdag 29 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–4 °C · Mest klart",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+    },
+    "title": "Ord, röster och gränser",
+    "story": "På en karta över en föränderlig värld möts årets nya svenska ord, Serbiens politiska vägval och Europas vädjan om återhållsamhet i Karibien. Tecken på hur språk, demokrati och diplomati formar vår gemensamma tillvaro.",
+    "styles": [
+      "Medieval manuscript illustration",
+      "Illustrated cartography"
+    ],
+    "news": [
+      {
+        "headline": "Årets nyord speglar politik och teknik",
+        "summary": "Språkrådet och Språktidningen presenterade årets nyordslista den 28 december. Många av orden har koppling till politiska diskussioner och tekniska förändringar.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista",
+          "https://www.sverigesradio.se/avsnitt/mandag-28-december-2026"
+        ]
+      },
+      {
+        "headline": "Preliminära resultat från Serbiens val",
+        "summary": "Serbiens valkommission presenterade preliminära resultat från söndagens presidentval på måndagen. Studentlistans kandidat Radomir Saičić hade fått en klar majoritet av rösterna.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.srbija.gov.rs/vest/en/292596/preliminary-presidential-election-results-announced.php",
+          "https://apnews.com/article/99d4d34c95b6f22140acd264265b77ca"
+        ]
+      },
+      {
+        "headline": "EU vädjar om återhållsamhet kring Kuba",
+        "summary": "Efter USA:s angrepp mot Kuba uppmanade EU:s utrikeschef på måndagen parterna att dämpa spänningarna och respektera internationell rätt. Uttalandet fick stöd av 26 av unionens medlemsländer.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.reuters.com/world/european-union-urges-de-escalation-cuba-2026-12-28/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "fad06f0d450075ee0eeb5f025ff99b38413e3b3ad7a8de772784f4a445f3dce0",
+      "image": "editions/2026-12-29--20261229T035812409000Z/frame.bin",
+      "preview": "editions/2026-12-29--20261229T035812409000Z/art.png",
+      "edition_id": "2026-12-29--20261229T035812409000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
     "date": "2026-12-28",
     "date_label": "Måndag 28 december 2026",
     "weather": {

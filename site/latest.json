@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "width": 1280,
   "height": 720,
   "grayscale_levels": 8,
   "format": "inkplate-gray4-v1",
   "size": 460800,
-  "sha256": "56c8fc3b462ab5800406182373db5d60454e1eae53ed8cb58946c748a36562fd",
-  "image": "editions/2026-12-28--20261228T212725683000Z/frame.bin",
-  "preview": "editions/2026-12-28--20261228T212725683000Z/art.png",
-  "edition_id": "2026-12-28--20261228T212725683000Z"
+  "sha256": "fad06f0d450075ee0eeb5f025ff99b38413e3b3ad7a8de772784f4a445f3dce0",
+  "image": "editions/2026-12-29--20261229T035812409000Z/frame.bin",
+  "preview": "editions/2026-12-29--20261229T035812409000Z/art.png",
+  "edition_id": "2026-12-29--20261229T035812409000Z"
 }
