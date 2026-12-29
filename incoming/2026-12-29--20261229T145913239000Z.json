@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "date_label": "Tisdag 29 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mest klart",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Vid gränsen till ljuset",
+  "story": "På en kaj i skymningen möter tröstens ljus de hårda silhuetterna av världshandel och stängda gränser. Människor söker trygghet, varor färdas över haven och vägen hem kan förbli stängd.",
+  "styles": [
+    "Copperplate engraving",
+    "Silhouette art"
+  ],
+  "news": [
+    {
+      "headline": "Trygghetsarbete i Tallkrogen",
+      "summary": "Under måndagen fanns polis och Röda Korset i villaområdet för att stödja de boende efter helgens dödliga våld.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-december-smh0js"
+      ]
+    },
+    {
+      "headline": "USA:s underskott i varuhandeln når rekord",
+      "summary": "Den amerikanska statistikmyndigheten presenterade måndagens preliminära siffror för november: varuhandelsunderskottet uppgick till 162,7 miljarder dollar. Investeringar i bland annat AI-teknik drev importen uppåt, enligt Reuters.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+        "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+      ]
+    },
+    {
+      "headline": "Hasinas försök att återvända stoppas",
+      "summary": "Bangladeshs tidigare premiärminister Sheikh Hasina fick på måndagen inte komma in i landet när hon försökte återvända från Indien. Händelsen fördjupade den politiska spänningen.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
+        "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef"
+      ]
+    }
+  ]
+}
