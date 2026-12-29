@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-29",
+  "date_label": "Tisdag 29 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mest klart",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Röster över vattnet",
+  "story": "Nya ord, en vädjan om samtal i stället för konflikt och en länge uppskjuten valrörelse förenas i ett flodlandskap. Tryckta tecken och människors röster färdas över vattnet, mot en öppnare horisont.",
+  "styles": [
+    "Japanese woodcut",
+    "Pointillism"
+  ],
+  "news": [
+    {
+      "headline": "Nyordslistan ger samtiden nya uttryck",
+      "summary": "Språkrådet och Språktidningen släppte måndagens nyordslista. Bland de 23 uttrycken finns ord för både politiska frågor och digitala fenomen.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista"
+      ]
+    },
+    {
+      "headline": "FN vädjar om dialog mellan USA och Kuba",
+      "summary": "FN:s generalsekreterare António Guterres fördömde USA:s angrepp mot Kuba på måndagen och uppmanade länderna att lösa motsättningarna fredligt.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.un.org/sg/fr/node/401528",
+        "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/"
+      ]
+    },
+    {
+      "headline": "Sydsudans president inleder valkampanj",
+      "summary": "Salva Kiir inledde sin presidentvalskampanj på måndagen i Juba inför det nationella val som planeras till februari 2027, det första sedan självständigheten.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.reuters.com/business/media-telecom/president-kiir-launches-campaign-south-sudans-first-national-election-2026-12-28/",
+        "https://www.radiotamazuj.org/en/news/article/kiir-pledges-accountable-government-if-elected-in-2027"
+      ]
+    }
+  ]
+}
