@@ -6,6 +6,63 @@
       "text": "Stockholm · 1–3 °C · Mest klart",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
     },
+    "title": "När världen väntar",
+    "story": "På en vindpinad gata möts ord på papper, vardagens sårbara digitala tjänster och långa köer av resenärer i oväder. En stunds väntan får skilda delar av världen att kännas nära varandra.",
+    "styles": [
+      "Black-and-white manga",
+      "Ink wash"
+    ],
+    "news": [
+      {
+        "headline": "Nya uttryck speglar året",
+        "summary": "Språkrådet och Språktidningen publicerade på måndagen en lista med 23 nyare eller allt mer använda svenska ord och uttryck.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista",
+          "https://www.svd.se/a/Wmq6Mj/har-ar-2026-ars-nyord"
+        ]
+      },
+      {
+        "headline": "Banktjänster åter efter digitalt avbrott",
+        "summary": "Standard Chartereds internet- och mobilbank drabbades av tekniska problem på måndagen i delar av Asien och Afrika. Tjänsterna återställdes under kvällen, enligt banken.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.reuters.com/world/asia-pacific/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-2026-12-28/",
+          "https://news.rthk.hk/rthk/en/component/k2/1883239-20261229.htm"
+        ]
+      },
+      {
+        "headline": "Vinteroväder stör resor på USA:s östkust",
+        "summary": "Måndagens kraftiga storm förde med sig snö, regn och hårda vindar i östra USA. Många julresenärer försenades på vägar och flygplatser.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.wbur.org/news/2026/12/28/massachusetts-noreaster-travel-disruptions",
+          "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "32ec189d1c1fc23666b8f674a882b881054731a14f927cb907943919bc876bcb",
+      "image": "editions/2026-12-29--20261229T175823678000Z/frame.bin",
+      "preview": "editions/2026-12-29--20261229T175823678000Z/art.png",
+      "edition_id": "2026-12-29--20261229T175823678000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-29",
+    "date_label": "Tisdag 29 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–3 °C · Mest klart",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+    },
     "title": "Kraft och motvikt",
     "story": "En geometrisk industristad får gestalta samtidens obalanser: konkurrensen om elektricitet, teknikens växande roll i världshandeln och behovet av diplomati. En bro mellan två människor blir bildens motvikt till maskinerna.",
     "styles": [
