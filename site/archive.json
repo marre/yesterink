@@ -6,6 +6,63 @@
       "text": "Stockholm · 1–3 °C · Mest klart",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
     },
+    "title": "Ord mellan gränser",
+    "story": "En geometrisk stadsmiljö ger plats åt ord som föds, gränser som stängs och diplomatiska försök att öppna vägar till samtal.",
+    "styles": [
+      "Constructivism",
+      "Bauhaus"
+    ],
+    "news": [
+      {
+        "headline": "2026 års svenska nyord presenterades",
+        "summary": "Årets lista från Språkrådet och Språktidningen publicerades den 28 december med flera uttryck som speglar samhällsdebatt och teknikutveckling.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista",
+          "https://www.sverigesradio.se/avsnitt/mandag-28-december-2026"
+        ]
+      },
+      {
+        "headline": "Sheikh Hasinas försök att återvända stoppades",
+        "summary": "Bangladeshs tidigare premiärminister försökte på måndagen återvända från Indien men uppgav att hon nekades inresa. Försöket följdes av oroligheter i Bangladesh.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
+          "https://www.reuters.com/world/asia-pacific/sheikh-hasina-unlikely-attempt-another-return-bangladesh-until-government-2026-12-28/"
+        ]
+      },
+      {
+        "headline": "FN:s generalsekreterare uppmanade till dialog",
+        "summary": "António Guterres fördömde USA:s angrepp mot Kuba på måndagen och efterfrågade återhållsamhet och fredliga förhandlingar i enlighet med FN-stadgan.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.un.org/sg/fr/node/401528",
+          "https://www.investing.com/news/world-news/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-deescalation-5104829"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "ed85847cce334512c440d7d61cf78b3f110d6906e4e1a1021fb9025664e9ea49",
+      "image": "editions/2026-12-29--20261229T070217554000Z/frame.bin",
+      "preview": "editions/2026-12-29--20261229T070217554000Z/art.png",
+      "edition_id": "2026-12-29--20261229T070217554000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-29",
+    "date_label": "Tisdag 29 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–3 °C · Mest klart",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+    },
     "title": "Det som väger tungt",
     "story": "I en fantasifull gotisk handelshall vägs tekniken mot vår förmåga att formulera nya ord och räkna demokratiska röster. Slingrande ornament förenar språk, ekonomi och politik i samma rum.",
     "styles": [
