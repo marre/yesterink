@@ -1,8 +1,8 @@
 # Yesterink
 
-**Yesterday's world. Today's artwork.**
+**The world's news. Today's artwork.**
 
-A daily illustrated almanac, inspired by yesterday's significant news and today's Stockholm weather. Designed for e-paper and the web.
+An illustrated almanac inspired by significant news and today's Stockholm weather. Morning editions (05:00–10:00 Stockholm time) cover yesterday's events; afternoon and evening editions (15:00–20:00) cover today's developments. Designed for e-paper and the web.
 
 ## Read
 Once GitHub Pages is enabled: [Today's edition](https://marre.github.io/yesterink/) · [Archive](https://marre.github.io/yesterink/archive.html).

@@ -50,7 +50,8 @@ def edition_day(edition_id):
                 "Edition timestamp does not match local date")
     return day
 
-def validate(b, day, styles):
+def validate(b, edition_id, styles):
+    day = edition_day(edition_id)
     parsed = date.fromisoformat(day)
     require(parsed.isoformat() == day and b["date"] == day, "Date mismatch")
     for k in ("date_label", "title", "story"):
@@ -60,8 +61,17 @@ def validate(b, day, styles):
     require(isinstance(s, list) and len(s) == 2 and len(set(s)) == 2 and all(x in styles for x in s), "Select two known styles")
     news = b["news"]
     require(isinstance(news, list) and 3 <= len(news) <= 5, "Select 3–5 stories")
+    # Old briefs used yesterday's events even for afternoon editions.
+    expected_news_date = (parsed - timedelta(days=1)).isoformat()
+    if "news_date" in b:
+        stamp = edition_id.partition("--")[2]
+        if stamp:
+            instant = datetime.strptime(stamp, "%Y%m%dT%H%M%S%fZ").replace(tzinfo=ZoneInfo("UTC"))
+            if instant.astimezone(ZoneInfo("Europe/Stockholm")).hour >= 12:
+                expected_news_date = day
+        require(b["news_date"] == expected_news_date, "Wrong news date for edition window")
     for n in news:
-        require(n["event_date"] == (parsed - timedelta(days=1)).isoformat(), "Wrong event date")
+        require(n["event_date"] == expected_news_date, "Wrong event date")
         require(nonempty(n["headline"]) and nonempty(n["summary"]), "Missing headline/summary")
         sources = n["sources"]
         require(isinstance(sources, list) and bool(sources) and all(https_url(x) for x in sources), "Missing HTTPS sources")
@@ -107,7 +117,7 @@ def publish(root=ROOT, today=None):
         if dest.exists():
             continue
         brief = read_json(path)
-        validate(brief, day, styles)
+        validate(brief, edition_id, styles)
         source = incoming / (edition_id + ".png")
         prompt_path = incoming / (edition_id + ".prompt.txt")
         if source.exists():

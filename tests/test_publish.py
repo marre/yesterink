@@ -7,9 +7,40 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 from PIL import Image
-from publish import convert, publish, PALETTE, LOGICAL, WIDTH, HEIGHT
+from publish import convert, publish, validate, PALETTE, LOGICAL, WIDTH, HEIGHT
 
 class PublicationTests(unittest.TestCase):
+    def test_news_date_windows(self):
+        for day, morning, afternoon in (
+            ("2026-12-30", "20261230T040000000000Z", "20261230T135600000000Z"),
+            ("2027-07-01", "20270701T030000000000Z", "20270701T125600000000Z"),
+        ):
+            previous = "2026-12-29" if day == "2026-12-30" else "2027-06-30"
+            brief = {"date":day,"date_label":"Test","title":"Test","story":"Test",
+                     "weather":{"text":"Stockholm","source":"https://example.org"},
+                     "styles":["A","B"],"news":[{"headline":"Test","summary":"Test",
+                     "event_date":previous,"sources":["https://example.org"]} for _ in range(3)]}
+            am, pm = day + "--" + morning, day + "--" + afternoon
+            # Legacy afternoon and date-only briefs must continue to work.
+            validate(brief, day, {"A","B"})
+            validate(brief, pm, {"A","B"})
+            brief["news_date"] = previous
+            validate(brief, am, {"A","B"})
+            with self.assertRaisesRegex(ValueError, "Wrong news date"):
+                validate(brief, pm, {"A","B"})
+            brief["news_date"] = day
+            for n in brief["news"]:
+                n["event_date"] = day
+            validate(brief, pm, {"A","B"})
+            with self.assertRaisesRegex(ValueError, "Wrong news date"):
+                validate(brief, am, {"A","B"})
+            brief["news"][0]["event_date"] = previous
+            with self.assertRaisesRegex(ValueError, "Wrong event date"):
+                validate(brief, pm, {"A","B"})
+            brief["news_date"] = "2099-01-01"
+            with self.assertRaisesRegex(ValueError, "Wrong news date"):
+                validate(brief, pm, {"A","B"})
+
     def test_native_order(self):
         im = Image.new("L", (WIDTH, HEIGHT))
         im.putdata(list(PALETTE) * (WIDTH * HEIGHT // 8))
@@ -104,6 +135,10 @@ class PublicationTests(unittest.TestCase):
             first_frame = site / "editions" / first / "frame.bin"
             self.assertEqual(json.loads((site / "latest.json").read_text())["edition_id"], first)
             self.assertEqual(first_frame.read_bytes(), b"\xff"*460800)
+            # A current-day afternoon edition can replace the morning alias.
+            brief["news_date"] = day
+            for n in brief["news"]:
+                n["event_date"] = day
             supply(second, 0)
             publish(root, day)
             archive = json.loads((site / "archive.json").read_text())
@@ -117,6 +152,8 @@ class PublicationTests(unittest.TestCase):
                 self.assertIn("editions/"+edition_id+"/index.html", (site / "archive.html").read_text())
             self.assertIn("editions/"+second+"/art.png", (site / "index.html").read_text())
             self.assertIn("../../editions/"+second+"/art.png", (site / "editions" / second / "index.html").read_text())
+            self.assertEqual(archive[0]["news_date"], day)
+            self.assertIn("Nyheterna bakom bilden · " + day, (site / "index.html").read_text())
             supply(first, 0)
             publish(root, day)
             self.assertEqual(first_frame.read_bytes(), b"\xff"*460800)

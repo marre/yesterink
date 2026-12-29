@@ -7,7 +7,7 @@ def page(title, content, prefix=""):
 <html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} — Yesterink</title><link rel="stylesheet" href="{prefix}style.css"></head>
 <body><header><a class="brand" href="{prefix}index.html">yesterink.</a><nav><a href="{prefix}index.html">Dagens bild</a><a href="{prefix}archive.html">Arkiv</a></nav></header>
-<main>{content}</main><footer>Gårdagens värld. Dagens konst. · AI-assisterad redaktionell illustration · <a href="https://github.com/marre/yesterink">Yesterink av Markus Eriksson · AGPL-3.0</a></footer></body></html>"""
+<main>{content}</main><footer>Världens nyheter. Dagens konst. · AI-assisterad redaktionell illustration · <a href="https://github.com/marre/yesterink">Yesterink av Markus Eriksson · AGPL-3.0</a></footer></body></html>"""
 
 def edition(b, prefix="", latest=False):
     day = e(b["date"])
@@ -18,7 +18,7 @@ def edition(b, prefix="", latest=False):
     return f"""<article>{freshness}<p class="eyebrow">{e(b['date_label'])}</p>
 <h1>{e(b['title'])}</h1><figure><a href="{folder}art.png"><img class="hero" width="1280" height="720" src="{folder}art.png" alt="{e(b['title'], quote=True)}"></a><figcaption>{e(b['weather']['text'])} · <a href="{e(b['weather']['source'], quote=True)}">Väderkälla</a></figcaption></figure>
 <p class="story">{e(b['story'])}</p><p class="styles">{e(' × '.join(b['styles']))}</p>
-<details><summary>Nyheterna bakom bilden</summary><ol>{sources}</ol></details>
+<details><summary>Nyheterna bakom bilden · {e(b.get("news_date", b["news"][0]["event_date"]))}</summary><ol>{sources}</ol></details>
 <p class="links"><a href="{folder}index.html">Permanent länk</a> · <a href="{folder}art.png">PNG</a> · <a href="{folder}frame.bin">Inkplate</a> · <a href="{folder}prompt.txt">Bildprompt</a></p></article>"""
 
 def build_site(site: Path, archive):
@@ -27,7 +27,7 @@ def build_site(site: Path, archive):
     if archive:
         root = edition(archive[0], latest=True)
     else:
-        root = '<p class="eyebrow">En ny bild varje dag</p><h1>Gårdagens värld.<br>Dagens konst.</h1><p>Den första utgåvan har ännu inte publicerats.</p>'
+        root = '<p class="eyebrow">En ny bild varje dag</p><h1>Världens nyheter.<br>Dagens konst.</h1><p>Den första utgåvan har ännu inte publicerats.</p>'
     write(site / "index.html", page("Dagens bild", root))
     cards = []
     for b in archive:
