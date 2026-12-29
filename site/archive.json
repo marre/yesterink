@@ -6,6 +6,62 @@
       "text": "Stockholm · 1–4 °C · Mest klart",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
     },
+    "title": "Ljus genom ovädret",
+    "story": "På en märklig station möts tre bilder av väntan och motståndskraft: omsorgen om grannar i Tallkrogen, vägen mot ett första nationellt val i Sydsudan och resenärer som möter vinteroväder i USA.",
+    "styles": [
+      "Magical realism",
+      "Black-and-white manga"
+    ],
+    "news": [
+      {
+        "headline": "Stöd på plats i Tallkrogen",
+        "summary": "Under måndagen fanns polis och Röda korset i Tallkrogen för att möta människor i området efter helgens dödliga våld.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-28-december-smh0js"
+        ]
+      },
+      {
+        "headline": "Valkampanj inledd i Sydsudan",
+        "summary": "President Salva Kiir inledde sin valkampanj inför det planerade valet i februari. Det skulle bli landets första nationella val sedan självständigheten 2011.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.reuters.com/business/media-telecom/president-kiir-launches-campaign-south-sudans-first-national-election-2026-12-28/",
+          "https://www.radiotamazuj.org/en/news/article/kiir-pledges-accountable-government-if-elected-in-2027"
+        ]
+      },
+      {
+        "headline": "Vinterstorm stör resor på USA:s östkust",
+        "summary": "Ett kraftigt oväder med regn, snö och hårda vindar drabbade östra USA under måndagen. Resor efter julhelgen stördes och många hushåll drabbades av strömavbrott.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b",
+          "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "2002de9054a689d98d698e1d45814b3e3ba3885cffb61fbfdc2438c521835553",
+      "image": "editions/2026-12-29--20261229T050057463000Z/frame.bin",
+      "preview": "editions/2026-12-29--20261229T050057463000Z/art.png",
+      "edition_id": "2026-12-29--20261229T050057463000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-29",
+    "date_label": "Tisdag 29 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–4 °C · Mest klart",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+    },
     "title": "Ord, röster och gränser",
     "story": "På en karta över en föränderlig värld möts årets nya svenska ord, Serbiens politiska vägval och Europas vädjan om återhållsamhet i Karibien. Tecken på hur språk, demokrati och diplomati formar vår gemensamma tillvaro.",
     "styles": [
