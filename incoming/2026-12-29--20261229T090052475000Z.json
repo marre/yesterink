@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-29",
+  "date_label": "Tisdag 29 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mest klart",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "En värld i pappersveck",
+  "story": "En liten värld av klippt papper visar hur nya ord, globala handelsflöden och en stundande valrörelse tar form. Tre samhällsförändringar binds samman av gator och vatten.",
+  "styles": [
+    "Isometric miniature world",
+    "Paper cutting"
+  ],
+  "news": [
+    {
+      "headline": "Nyordslistan för 2026 publicerades",
+      "summary": "Språkrådet och Språktidningen presenterade årets nyord på måndagen. Samhällsdebatt och teknikutveckling har präglat många av uttrycken.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista",
+        "https://www.sverigesradio.se/avsnitt/mandag-28-december-2026"
+      ]
+    },
+    {
+      "headline": "Rekordstort underskott i USA:s varuhandel",
+      "summary": "Amerikanska statistikmyndigheten publicerade måndagens uppgifter för november. Underskottet uppgick till 162,7 miljarder dollar, bland annat till följd av ökad import av högteknologisk utrustning.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+        "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf"
+      ]
+    },
+    {
+      "headline": "Valkampanj tar fart i Sydsudan",
+      "summary": "Sydsudans president Salva Kiir inledde sin valkampanj den 28 december inför valet som planeras till februari 2027, landets första nationella val sedan självständigheten.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.reuters.com/business/media-telecom/president-kiir-launches-campaign-south-sudans-first-national-election-2026-12-28/",
+        "https://www.radiotamazuj.org/en/news/article/kiir-pledges-accountable-government-if-elected-in-2027"
+      ]
+    }
+  ]
+}
