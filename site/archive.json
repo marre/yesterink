@@ -6,6 +6,63 @@
       "text": "Stockholm · 1–3 °C · Mest klart",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
     },
+    "title": "Kraft och motvikt",
+    "story": "En geometrisk industristad får gestalta samtidens obalanser: konkurrensen om elektricitet, teknikens växande roll i världshandeln och behovet av diplomati. En bro mellan två människor blir bildens motvikt till maskinerna.",
+    "styles": [
+      "Constructivism",
+      "Visual allegory"
+    ],
+    "news": [
+      {
+        "headline": "Pappersfacket oroas av datacentrens elbehov",
+        "summary": "I en intervju publicerad på måndagen uttryckte fackordföranden vid Rottneros bruk oro för att nya datacenter kan höja elpriserna och påverka arbetstillfällena i pappersindustrin.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/varmland/datacenter-kan-driva-upp-elpriserna-pappersfacket-i-rottneros-oroat",
+          "https://omni.se/fackets-oro-datacenter-driver-upp-elpriser-och-hotar-jobben/a/6PkG5r"
+        ]
+      },
+      {
+        "headline": "Nytt rekord för USA:s varuhandelsunderskott",
+        "summary": "Preliminära siffror för november publicerades på måndagen. Underskottet uppgick till 162,7 miljarder dollar, samtidigt som importen av kapitalvaror ökade.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+          "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+        ]
+      },
+      {
+        "headline": "FN manar till fredlig dialog",
+        "summary": "Efter USA:s angrepp mot Kuba uppmanade FN:s generalsekreterare på måndagen båda länderna att undvika ytterligare militär konfrontation och söka fredliga lösningar.",
+        "event_date": "2026-12-28",
+        "sources": [
+          "https://www.un.org/sg/fr/node/401528",
+          "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-for-de-escalation-2026-12-28/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-29",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "9b88a8d540ad43fe03e94bd0c56400539724a90aa8d70920132830d923966d50",
+      "image": "editions/2026-12-29--20261229T165642800000Z/frame.bin",
+      "preview": "editions/2026-12-29--20261229T165642800000Z/art.png",
+      "edition_id": "2026-12-29--20261229T165642800000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-29",
+    "date_label": "Tisdag 29 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–3 °C · Mest klart",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+    },
     "title": "Röster över vattnet",
     "story": "Nya ord, en vädjan om samtal i stället för konflikt och en länge uppskjuten valrörelse förenas i ett flodlandskap. Tryckta tecken och människors röster färdas över vattnet, mot en öppnare horisont.",
     "styles": [
