@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-29",
+  "date_label": "Tisdag 29 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mest klart",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Det som väger tungt",
+  "story": "I en fantasifull gotisk handelshall vägs tekniken mot vår förmåga att formulera nya ord och räkna demokratiska röster. Slingrande ornament förenar språk, ekonomi och politik i samma rum.",
+  "styles": [
+    "Art Nouveau",
+    "Gothic illustration"
+  ],
+  "news": [
+    {
+      "headline": "Nya ord för en föränderlig tid",
+      "summary": "Språkrådet och Språktidningen offentliggjorde årets nyordslista på måndagen. Bland orden finns uttryck präglade av politik och digital teknik.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista",
+        "https://www.sverigesradio.se/avsnitt/mandag-28-december-2026"
+      ]
+    },
+    {
+      "headline": "USA:s varuhandel visar rekordunderskott",
+      "summary": "Statistik som publicerades den 28 december visade att USA:s underskott i varuhandeln uppgick till 162,7 miljarder dollar i november. Importen av utrustning för bland annat AI-investeringar bidrog till ökningen.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf",
+        "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/"
+      ]
+    },
+    {
+      "headline": "Serbiens valmyndighet redovisade preliminära resultat",
+      "summary": "Valmyndigheten redovisade måndagens preliminära sammanräkning av söndagens presidentval, där studentlistans kandidat Radomir Saičić ledde stort.",
+      "event_date": "2026-12-28",
+      "sources": [
+        "https://www.srbija.gov.rs/vest/en/292596/preliminary-presidential-election-results-announced.php",
+        "https://apnews.com/article/99d4d34c95b6f22140acd264265b77ca"
+      ]
+    }
+  ]
+}
