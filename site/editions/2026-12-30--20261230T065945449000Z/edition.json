@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-29",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Blickar mot nästa år",
+  "story": "I en vardaglig verkstad möts fotbollens förväntningar, rymdfartens framsteg och påminnelsen om att teknik också kan behöva göras om. Tre rörelser framåt tar form i ett varmt ljus av kol och papper.",
+  "styles": [
+    "Charcoal drawing",
+    "Flemish genre painting"
+  ],
+  "news": [
+    {
+      "headline": "Sverige planerar match mot Brasilien",
+      "summary": "Svenska Fotbollförbundet meddelade den 29 december att förbunden nått en muntlig överenskommelse om en vänskapsmatch mellan herrlandslagen i Solna den 30 mars 2027.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.svenskfotboll.se/nyheter/landslag/2026/12/brasilien-till-strawberry-arena-i-mars/"
+      ]
+    },
+    {
+      "headline": "Kinesisk rymdfart nådde rekord",
+      "summary": "Kinas rymdmyndighet uppgav på tisdagen att landet genomfört 99 rymduppskjutningar under 2026, varav omkring två tredjedelar kommersiella.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.reuters.com/business/media-telecom/china-reports-record-99-space-launches-2026-2026-12-29/",
+        "https://www.ecns.cn/cns-wire/2026-12-29/detail-ihfpneat0560907.shtml"
+      ]
+    },
+    {
+      "headline": "Nissan återkallar bilar i USA",
+      "summary": "Den amerikanska trafiksäkerhetsmyndigheten NHTSA uppgav den 29 december att Nissan återkallar nära 197 000 bilar på grund av ett mjukvarufel som kan göra backkamerans bild blank eller förvrängd.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.reuters.com/legal/litigation/nissan-recall-over-196000-us-vehicles-over-rear-view-camera-glitch-2026-12-29/",
+        "https://www.cbsnews.com/news/nissan-recall-kicks-sentra-rearview-camera-glitch/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "af4d69480cefcf11dedb9bf3de8cf0788f6ced9a4e92c0ca7cd6057c89a4b09c",
+    "image": "editions/2026-12-30--20261230T065945449000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T065945449000Z/art.png",
+    "edition_id": "2026-12-30--20261230T065945449000Z"
+  },
+  "image_model": "supplied"
+}
