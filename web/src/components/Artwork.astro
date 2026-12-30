@@ -1,0 +1,24 @@
+---
+import { editionUrl, type Edition } from '../lib/archive';
+import NewsSources from './NewsSources.astro';
+interface Props { edition: Edition }
+const { edition: b } = Astro.props;
+---
+<article>
+  <p class="muted">{b.date_label}</p>
+  <h1>{b.title}</h1>
+  <figure>
+    <a href={editionUrl(b, 'art.png')}><img class="hero" width="1280" height="720" src={editionUrl(b, 'art.png')} alt={b.title} /></a>
+    <figcaption>{b.weather.text} · <a href={b.weather.source}>Väderkälla</a></figcaption>
+  </figure>
+  <p class="story">{b.story}</p>
+  <p class="muted">{b.styles.join(' × ')}</p>
+  <NewsSources edition={b} />
+  <p class="muted"><a href={editionUrl(b)}>Permanent länk</a> · <a href={editionUrl(b, 'art.png')}>PNG</a> · <a href={editionUrl(b, 'frame.bin')}>Inkplate</a> · <a href={editionUrl(b, 'prompt.txt')}>Bildprompt</a></p>
+</article>
+<style>
+  figure { margin: 0; }
+  .hero { background: white; border: 1px solid var(--color-border); }
+  figcaption { padding: 8px 0; }
+  .story { font: 1.3rem/1.6 var(--font-editorial); max-width: 65ch; }
+</style>

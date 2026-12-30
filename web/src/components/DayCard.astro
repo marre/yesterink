@@ -1,0 +1,14 @@
+---
+import { dayUrl, editionUrl, imageCount, type Edition } from '../lib/archive';
+import Card from './Card.astro';
+interface Props { items: Edition[] }
+const { items } = Astro.props;
+const first = items[0];
+---
+<Card href={dayUrl(first.date)} image={editionUrl(first, 'art.png')}>
+  <strong><time datetime={first.date}>{first.date_label}</time></strong>
+  <span class="muted">{imageCount(items.length)}</span>
+</Card>
+<style>
+  strong time { font-size: 1rem; color: var(--color-ink); }
+</style>

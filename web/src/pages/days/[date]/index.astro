@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import DailyGallery from '../../../components/DailyGallery.astro';
+import { days, type Edition } from '../../../lib/archive';
+export function getStaticPaths() {
+  return [...days].map(([date, items]) => ({ params: { date }, props: { items } }));
+}
+interface Props { items: Edition[] }
+const { items } = Astro.props;
+---
+<BaseLayout title={items[0].date_label}><DailyGallery items={items} /></BaseLayout>

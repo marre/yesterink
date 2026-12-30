@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Artwork from '../../../components/Artwork.astro';
+import { archive, editionId, dayUrl, type Edition } from '../../../lib/archive';
+export function getStaticPaths() {
+  return archive.map(edition => ({ params: { id: editionId(edition) }, props: { edition } }));
+}
+interface Props { edition: Edition }
+const { edition } = Astro.props;
+---
+<BaseLayout title={edition.title}>
+  <Artwork edition={edition} />
+  <p class="muted"><a href={dayUrl(edition.date)}>Alla bilder från dagen</a></p>
+</BaseLayout>

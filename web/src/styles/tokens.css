@@ -1,0 +1,11 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+:root {
+  color-scheme: light;
+  --color-paper: #f7f5ef;
+  --color-ink: #252421;
+  --color-muted: #6d6a64;
+  --color-border: #d6d3ca;
+  --font-editorial: Georgia, serif;
+  --font-body: system-ui, sans-serif;
+  --content-width: 1180px;
+}

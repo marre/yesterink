@@ -12,7 +12,6 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageOps
-from website import build_site
 
 ROOT = Path(__file__).resolve().parent
 WIDTH, HEIGHT = 1280, 720
@@ -161,7 +160,6 @@ def publish(root=ROOT, today=None):
         (site / "latest.bin").write_bytes(frame)
         (site / "latest.png").write_bytes(preview)
         write_json(site / "latest.json", latest)
-    build_site(site, archive)
 
 if __name__ == "__main__":
     publish()

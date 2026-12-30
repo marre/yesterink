@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import DailyGallery from '../components/DailyGallery.astro';
+import { archive, days } from '../lib/archive';
+const items = archive.length ? days.get(archive[0].date)! : [];
+---
+<BaseLayout title="Dagens bilder">
+  {items.length ? <DailyGallery items={items} latest /> : <>
+    <p class="muted">En ny bild varje dag</p>
+    <h1>Världens nyheter.<br />Dagens konst.</h1>
+    <p>Den första utgåvan har ännu inte publicerats.</p>
+  </>}
+</BaseLayout>
