@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-29",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Vägar till nästa steg",
+  "story": "En väntande järnväg och en kraftstation vars återstart dröjer möter en ny politisk riktning i Spanien. I den strama arkitekturen bryter fria bläckfält upp symmetrin som en bild av förändring och väntan.",
+  "styles": [
+    "Art Deco",
+    "Abstract expressionism"
+  ],
+  "news": [
+    {
+      "headline": "Ringhals 3 får vänta längre",
+      "summary": "Vattenfall meddelade den 29 december att planerad anslutning av reaktorn Ringhals 3 till elnätet flyttas fram till början av januari.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://group.vattenfall.com/se/nyheter-och-press/nyheter/2026/uppdaterade-umm-for-ringhals-3-och-42",
+        "https://www.svt.se/nyheter/lokalt/halland/aterstart-av-ringhals-3-forsenas-annu-en-gang"
+      ]
+    },
+    {
+      "headline": "Elfel försenade tåg",
+      "summary": "Ett elektriskt fel vid Stockholms centralstation begränsade antalet användbara spår och medförde förseningar på flera svenska järnvägssträckor.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/vasternorrland/elfel-orsakar-tagforseningar-i-stora-delar-av-landet?mobilmeny=1",
+        "https://omni.se/tagforseningar-pa-manga-hall-i-landet/a/AR3K5q"
+      ]
+    },
+    {
+      "headline": "Spaniens kung nominerade Feijóo",
+      "summary": "Kung Felipe VI utsåg på tisdagen Alberto Núñez Feijóo till kandidat inför parlamentets omröstning om nästa premiärminister efter valet i november.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/",
+        "https://apnews.com/article/8e233ce7a9ec0b21e9e3cb94a60a901f"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "1cda3f891e40061904b27360c908eed07442d953ecef0f6bbfcd3b4655cbe459",
+    "image": "editions/2026-12-30--20261230T045905701000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T045905701000Z/art.png",
+    "edition_id": "2026-12-30--20261230T045905701000Z"
+  },
+  "image_model": "supplied"
+}
