@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-30",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Stadens många avvägningar",
+  "story": "I en tänkt stad binds rättssäkerhet, digital integritet, hushållens oro och svensk idrottsglädje samman av gator och torg. Dagens händelser påminner om hur olika institutioner påverkar vardagen.",
+  "styles": [
+    "Illustrated cartography",
+    "Clear-line illustration"
+  ],
+  "news": [
+    {
+      "headline": "HD prövar häktning av 14-åring",
+      "summary": "Högsta domstolen bedömer i det första sådana avgörandet efter den sänkta straffbarhetsåldern att häktning av en 14-åring kan vara befogad när synnerliga skäl finns. Domstolen ansåg att kraven var uppfyllda i det aktuella fallet.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/stockholm/hd-ratt-att-hakta-14-arig-flicka",
+        "https://omni.se/hd-ratt-att-hakta-14-aring-nar-synnerliga-skal-finns/a/ezPjwl"
+      ]
+    },
+    {
+      "headline": "Meta avstår från överklagande i Italien",
+      "summary": "Italiens integritetsmyndighet meddelade att Meta har dragit tillbaka sitt överklagande av en sanktionsavgift på 25 miljoner euro, som gällde behandling av användaruppgifter i samband med valet 2022.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/technology/meta-drops-appeal-against-25-million-fine-italy-election-data-collection-2026-12-30/"
+      ]
+    },
+    {
+      "headline": "Italienska hushåll mer pessimistiska",
+      "summary": "Nya siffror från statistikmyndigheten Istat visade att konsumenternas förtroende sjönk till den lägsta nivån på över fyra år samtidigt som företagens förtroende steg.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/markets/europe/italy-business-confidence-rises-december-consumer-morale-unexpectedly-falls-2026-12-30/"
+      ]
+    },
+    {
+      "headline": "Sverige tog andra raka JVM-segern",
+      "summary": "Sverige besegrade Tyskland med 2–1 i junior-VM i ishockey under natten svensk tid.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.nhl.com/sv/news/andra-raka-segern-foer-sverige-efter-rysare-mot-tyskland",
+        "https://www.svt.se/nyheter/inrikes/30-december-nattens-nyheter-cbifzf"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "66ed038ea5ddbadecaf7ad0e28d7371a324da886d93c1155b681fccea722ebfb",
+    "image": "editions/2026-12-30--20261230T145826360000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T145826360000Z/art.png",
+    "edition_id": "2026-12-30--20261230T145826360000Z"
+  },
+  "image_model": "supplied"
+}
