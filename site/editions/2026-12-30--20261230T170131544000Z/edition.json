@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-30",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Under valven",
+  "story": "Genom ett gotiskt klosterliknande rum möts fyra frågor om rätt, frihet, fred och Europas ekonomiska framtid. Kopparstickets skuggor ger tyngd åt de öppna portarna och ljuset bakom dem.",
+  "styles": [
+    "Gothic illustration",
+    "Copperplate engraving"
+  ],
+  "news": [
+    {
+      "headline": "HD klargör kraven för häktning av unga",
+      "summary": "Högsta domstolen bedömde att synnerliga skäl fanns för den tidigare häktningen av en 14-årig misstänkt och betonade de mycket höga krav som ska ställas vid häktning av barn i den åldern.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.domstol.se/nyheter/2026/12/synnerliga-skal-har-funnits-att-hakta-en-14-aring/",
+        "https://www.svt.se/nyheter/lokalt/stockholm/hd-ratt-att-hakta-14-arig-flicka"
+      ]
+    },
+    {
+      "headline": "Påven vädjar till USA och Kuba om samtal",
+      "summary": "Påve Leo XIV uppmanade under onsdagens audiens ländernas ledningar att föra konstruktiv dialog och sätta den kubanska befolkningens bästa i centrum.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/",
+        "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c"
+      ]
+    },
+    {
+      "headline": "Hundratals krigsfångar återvänder",
+      "summary": "Ryssland och Ukraina genomförde en utväxling av 350 krigsfångar från vardera sidan.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+        "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      ]
+    },
+    {
+      "headline": "Ungern ska ta fram tidplan för euron",
+      "summary": "Finansminister András Kármán uppgav i en intervju att regeringen och centralbanken under 2027 ska utforma en tidplan för landets anslutning till euroområdet.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/markets/europe/hungarys-government-central-bank-set-euro-timetable-2027-finance-minister-says-2026-12-30/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "1ead32e14673dfd1fbe0ef22e52a04c05d05fee0cfc273d416b0d92aada22fa6",
+    "image": "editions/2026-12-30--20261230T170131544000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T170131544000Z/art.png",
+    "edition_id": "2026-12-30--20261230T170131544000Z"
+  },
+  "image_model": "supplied"
+}
