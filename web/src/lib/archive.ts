@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 
 export interface Edition {
   date: string;
@@ -13,7 +14,7 @@ export interface Edition {
   manifest: { edition_id?: string; date: string; preview: string; image: string; sha256: string };
 }
 
-export const archive: Edition[] = JSON.parse(readFileSync(new URL('../../.public/archive.json', import.meta.url), 'utf8'));
+export const archive: Edition[] = JSON.parse(readFileSync(resolve(process.cwd(), '.public/archive.json'), 'utf8'));
 // Preserve the Python publisher's canonical ordering, including legacy editions.
 export const days = new Map<string, Edition[]>();
 export const months = new Map<string, string[]>();
