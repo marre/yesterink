@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-29",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Rum för samordning",
+  "story": "Tre rum i ett gemensamt landskap av betong och bläck: vårdens pressade kapacitet, diplomatiska överläggningar om Kuba och förberedelser för en ny fångutväxling. Bilden gestaltar behovet av att människor och institutioner hittar vägar framåt.",
+  "styles": [
+    "Ink wash",
+    "Constructivism"
+  ],
+  "news": [
+    {
+      "headline": "Visby lasarett i stabsläge",
+      "summary": "Region Gotland höjde beredskapen vid Visby lasarett på tisdagseftermiddagen när fler patienter med influensa och covid-19 behövde vård och vårdplatserna var hårt belastade.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://gotland.se/arkiv/nyheter/vard-och-halsa/2026-12-29-visby-lasarett-gar-upp-i-stabslage?open.12_1a6868b7187eac12cca12bbb=true",
+        "https://omni.se/anstrangt-lage-pa-sjukhus-ser-ingen-minskning/a/yz7qXE"
+      ]
+    },
+    {
+      "headline": "Säkerhetsrådet möttes om Kuba",
+      "summary": "FN:s säkerhetsråd höll på tisdagen ett extra möte om USA:s militära angrepp mot Kuba. Flera länder kritiserade agerandet, medan USA försvarade sitt beslut.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.un.org/sg/fr/node/401528?ut=",
+        "https://yle.fi/a/7-10111143"
+      ]
+    },
+    {
+      "headline": "Ny fångutväxling aviserades",
+      "summary": "På tisdagen meddelades att Ryssland och Ukraina planerar att utväxla sammanlagt 1 400 krigsfångar under den 30 och 31 december.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+        "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "bf2d25c656c725d8d6e4d0ac53f4f51467e3c6f17746dba79bf2394054d4b114",
+    "image": "editions/2026-12-30--20261230T035707837000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T035707837000Z/art.png",
+    "edition_id": "2026-12-30--20261230T035707837000Z"
+  },
+  "image_model": "supplied"
+}
