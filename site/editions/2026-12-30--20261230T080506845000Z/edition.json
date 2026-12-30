@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-29",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Gränser och förbindelser",
+  "story": "På en station möter trötta resenärer en värld där gränser och förbindelser omförhandlas. Stillastående tågvagnar, en stämplad handling och en diplomatisk förhandling låter vardagens väntan spegla större politiska frågor.",
+  "styles": [
+    "Black-and-white manga",
+    "Ink wash"
+  ],
+  "news": [
+    {
+      "headline": "Tågtrafiken stördes av elfel",
+      "summary": "Ett elfel vid Stockholms centralstation på tisdagen minskade antalet tillgängliga spår och orsakade förseningar på flera svenska järnvägslinjer.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/vasternorrland/elfel-orsakar-tagforseningar-i-stora-delar-av-landet",
+        "https://omni.se/tagforseningar-pa-manga-hall-i-landet/a/AR3K5q"
+      ]
+    },
+    {
+      "headline": "Argentina skärper villkor för investerarmedborgarskap",
+      "summary": "Nya bestämmelser publicerades den 29 december om Argentinas program för medborgarskap genom investering. Minsta kontantbidrag höjs till 500 000 dollar och sökande måste visa laglig bosättning.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://www.reuters.com/world/americas/argentina-raises-golden-passport-price-500000-adds-residency-rule-2026-12-29/",
+        "https://www.boletinoficial.gov.ar/detalleAviso/primera/352423/20261229"
+      ]
+    },
+    {
+      "headline": "FN:s säkerhetsråd samlades om Kuba",
+      "summary": "På tisdagen diskuterade säkerhetsrådet USA:s angrepp mot Kuba vid ett extra möte. Flera delegationer kritiserade angreppet, medan USA försvarade sitt agerande.",
+      "event_date": "2026-12-29",
+      "sources": [
+        "https://journal.un.org/en/new-york/all/2026-12-29",
+        "https://yle.fi/a/7-10111143"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "dfe34f3073d74b68a8878e1d653c0a4d24a23182a5cbbe32aa0e8a4499f25c14",
+    "image": "editions/2026-12-30--20261230T080506845000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T080506845000Z/art.png",
+    "edition_id": "2026-12-30--20261230T080506845000Z"
+  },
+  "image_model": "supplied"
+}
