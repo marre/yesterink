@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-30",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Linjer över världen",
+  "story": "På en utvecklad karta länkas en svensk hockeyseger i Kanada till en appell om dialog över Karibien och Ungerns planering inför ett framtida valutabyte. Tre olika vägar framåt möts i grafiska kontraster.",
+  "styles": [
+    "Illustrated cartography",
+    "Pop art"
+  ],
+  "news": [
+    {
+      "headline": "Juniorkronorna vann mot Tyskland",
+      "summary": "Sverige besegrade Tyskland med 2–1 i junior-VM i ishockey under natten till onsdagen svensk tid, lagets andra raka seger i gruppspelet.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.nhl.com/sv/news/andra-raka-segern-foer-sverige-efter-rysare-mot-tyskland",
+        "https://www.svt.se/nyheter/inrikes/30-december-nattens-nyheter-cbifzf"
+      ]
+    },
+    {
+      "headline": "Påven manar USA och Kuba till samtal",
+      "summary": "Vid sin onsdagsaudiens den 30 december uppmanade påve Leo XIV USA och Kuba att snarast inleda en konstruktiv dialog efter de amerikanska angreppen mot Kuba tidigare i veckan.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/",
+        "https://vancouver.citynews.ca/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/"
+      ]
+    },
+    {
+      "headline": "Ungern ska ta fram en tidplan för euron",
+      "summary": "Ungerns finansminister András Kármán uppgav i en intervju publicerad på onsdagen att regeringen och centralbanken under 2027 ska planera stegen och tidpunkterna för en övergång till euron.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/markets/europe/hungarys-government-central-bank-set-euro-timetable-2027-finance-minister-says-2026-12-30/"
+      ]
+    }
+  ]
+}
