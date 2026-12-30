@@ -1,0 +1,11 @@
+---
+import { editionUrl, type Edition } from '../lib/archive';
+import Card from './Card.astro';
+import EditionTime from './EditionTime.astro';
+interface Props { edition: Edition }
+const { edition } = Astro.props;
+---
+<Card href={editionUrl(edition)} image={editionUrl(edition, 'art.png')}>
+  <EditionTime edition={edition} />
+  <strong>{edition.title}</strong>
+</Card>

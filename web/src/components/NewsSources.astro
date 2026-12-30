@@ -1,0 +1,19 @@
+---
+import type { Edition } from '../lib/archive';
+interface Props { edition: Edition }
+const { edition } = Astro.props;
+---
+<details>
+  <summary>Nyheterna bakom bilden · {edition.news_date ?? edition.news[0].event_date}</summary>
+  <ol>
+    {edition.news.map(n => <li><strong>{n.headline}</strong><p>{n.summary}</p>
+      {n.sources.map((link, i) => <>{i > 0 && ' · '}<a href={link} rel="noopener noreferrer">Källa {i+1}</a></>)}
+    </li>)}
+  </ol>
+</details>
+<style>
+  details { max-width: 75ch; border-top: 1px solid var(--color-border); padding-top: 16px; }
+  summary { cursor: pointer; font-weight: 600; }
+  li { margin: 16px 0; }
+  li p { margin: 4px 0; }
+</style>

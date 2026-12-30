@@ -1,0 +1,6 @@
+---
+import { editionTime, type Edition } from '../lib/archive';
+interface Props { edition: Edition }
+const time = editionTime(Astro.props.edition);
+---
+{time ? <time datetime={time.iso}>{time.label}</time> : <span class="muted">Tid saknas</span>}

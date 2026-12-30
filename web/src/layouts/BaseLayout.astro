@@ -1,0 +1,31 @@
+---
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/layout.css';
+import { url } from '../lib/archive';
+interface Props { title: string; }
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — Yesterink</title>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href={url('index.html')}>yesterink.</a>
+      <nav aria-label="Huvudmeny">
+        <a href={url('index.html')}>Dagens bilder</a>
+        <a href={url('archive.html')}>Arkiv</a>
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer>Världens nyheter. Dagens konst. · AI-assisterad redaktionell illustration · <a href="https://github.com/marre/yesterink">Yesterink av Markus Eriksson · AGPL-3.0</a></footer>
+  </body>
+</html>
+<style>
+  .brand { font: bold 2rem var(--font-editorial); letter-spacing: -.07em; text-decoration: none; }
+  nav { display: flex; gap: 20px; font-size: .9rem; }
+</style>

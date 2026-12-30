@@ -1,0 +1,13 @@
+---
+interface Props { href: string; image: string; }
+const { href, image } = Astro.props;
+---
+<a class="card" href={href}>
+  <img loading="lazy" decoding="async" width="1280" height="720" src={image} alt="" />
+  <slot />
+</a>
+<style>
+  .card { display: flex; flex-direction: column; gap: 4px; text-decoration: none; }
+  img { border: 1px solid var(--color-border); }
+  .card:hover :global(strong) { text-decoration: underline; }
+</style>

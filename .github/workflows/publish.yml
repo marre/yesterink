@@ -27,6 +27,14 @@ jobs:
           ENABLE_PAID_IMAGE_API: ${{ vars.ENABLE_PAID_IMAGE_API }}
           IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - run: python tests/verify_web.py site web/dist
       - name: Persist editions
         run: |
           git config user.name "github-actions[bot]"
@@ -38,7 +46,7 @@ jobs:
           fi
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: web/dist
   deploy:
     needs: publish
     runs-on: ubuntu-latest

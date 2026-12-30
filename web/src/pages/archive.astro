@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Gallery from '../components/Gallery.astro';
+import DayCard from '../components/DayCard.astro';
+import { archive, days, months, imageCount, monthTitle } from '../lib/archive';
+---
+<BaseLayout title="Arkiv">
+  <h1>Arkiv</h1>
+  {!days.size ? <p>Inga utgåvor ännu.</p> : <>
+    <p class="muted">{days.size} dagar · {imageCount(archive.length)}</p>
+    <p>Välj en dag för att se alla dess bilder.</p>
+    {months.size > 1 && <nav class="archive-months" aria-label="Månader i arkivet">
+      {[...months.keys()].map(month => <a href={'#month-' + month}>{monthTitle(month)}</a>)}
+    </nav>}
+    {[...months].map(([month, dates]) => <section class="section-divider" id={'month-' + month}>
+      <h2>{monthTitle(month)}</h2>
+      <Gallery>{dates.map(date => <DayCard items={days.get(date)!} />)}</Gallery>
+    </section>)}
+  </>}
+</BaseLayout>
+<style>
+  .archive-months { display: flex; flex-wrap: wrap; margin: 20px 0; gap: 8px 20px; }
+</style>
