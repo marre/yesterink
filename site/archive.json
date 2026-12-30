@@ -7,6 +7,62 @@
       "text": "Stockholm · 1–3 °C · Mycket moln",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
     },
+    "title": "Den lilla staden inför framtiden",
+    "story": "I en stad byggd av geometriska former väntar en fotbollsarena, ett parlament och små kvartersbutiker på det nya året. Lekfulla miniatyrer gestaltar förberedelser för möten, politiska beslut och investeringar.",
+    "styles": [
+      "Bauhaus",
+      "Diorama"
+    ],
+    "news": [
+      {
+        "headline": "Brasilien planeras komma till Solna",
+        "summary": "Svenska Fotbollförbundet meddelade den 29 december om en muntlig överenskommelse med Brasilien om en vänskapsmatch för herrlandslagen den 30 mars 2027.",
+        "event_date": "2026-12-29",
+        "sources": [
+          "https://www.svenskfotboll.se/nyheter/landslag/2026/12/brasilien-till-strawberry-arena-i-mars/"
+        ]
+      },
+      {
+        "headline": "Feijóo nomineras till premiärminister",
+        "summary": "Spaniens kung Felipe VI nominerade på tisdagen Alberto Núñez Feijóo till att bli nästa premiärminister. En omröstning i parlamentet väntar.",
+        "event_date": "2026-12-29",
+        "sources": [
+          "https://www.reuters.com/world/europe/spanish-king-nominates-conservative-feijoo-premiership-bid-2026-12-29/",
+          "https://apnews.com/article/8e233ce7a9ec0b21e9e3cb94a60a901f"
+        ]
+      },
+      {
+        "headline": "Kina förlänger stöd till låntagare",
+        "summary": "Den 29 december rapporterade Kina att fyra program med räntesubventioner för hushåll och företag förlängs till slutet av 2027, i syfte att främja efterfrågan och investeringar.",
+        "event_date": "2026-12-29",
+        "sources": [
+          "https://www.reuters.com/world/china-extends-loan-interest-subsidy-plans-through-2027-boost-demand-investment-2026-12-29/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-30",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "81d283685dbcbf6e34fbb9a74032879b0338fa44f70334aeba3f17ab3cb86ba0",
+      "image": "editions/2026-12-30--20261230T085748073000Z/frame.bin",
+      "preview": "editions/2026-12-30--20261230T085748073000Z/art.png",
+      "edition_id": "2026-12-30--20261230T085748073000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-30",
+    "news_date": "2026-12-29",
+    "date_label": "Onsdag 30 december 2026",
+    "weather": {
+      "text": "Stockholm · 1–3 °C · Mycket moln",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+    },
     "title": "Gränser och förbindelser",
     "story": "På en station möter trötta resenärer en värld där gränser och förbindelser omförhandlas. Stillastående tågvagnar, en stämplad handling och en diplomatisk förhandling låter vardagens väntan spegla större politiska frågor.",
     "styles": [
