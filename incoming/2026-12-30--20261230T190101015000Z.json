@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-30",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/"
+  },
+  "title": "Över det mörka vattnet",
+  "story": "En mörk och ljus tuschlandskapsskildring om frihet och ansvar. En bro över en flod får bära människors återkomst, rättens vågskål och hopp om dialog.",
+  "styles": [
+    "Chinese ink painting",
+    "German expressionism"
+  ],
+  "news": [
+    {
+      "headline": "HD: Rätt att häkta 14-åring",
+      "summary": "Högsta domstolen bedömde att synnerliga skäl fanns för den tidigare häktningen av en 14-årig misstänkt och framhöll de särskilt stränga krav som gäller.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.domstol.se/nyheter/2026/12/synnerliga-skal-har-funnits-att-hakta-en-14-aring/",
+        "https://www.svt.se/nyheter/lokalt/stockholm/hd-ratt-att-hakta-14-arig-flicka"
+      ]
+    },
+    {
+      "headline": "700 krigsfångar utväxlade",
+      "summary": "Ryssland och Ukraina utväxlade 350 krigsfångar vardera under onsdagen, enligt Reuters och AP.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/",
+        "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+      ]
+    },
+    {
+      "headline": "Påven vädjar om Kuba-samtal",
+      "summary": "Påve Leo XIV uppmanade USA och Kuba att föra konstruktiv dialog efter de amerikanska angreppen och sätta den kubanska befolkningens bästa i centrum.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c",
+        "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/"
+      ]
+    }
+  ]
+}
