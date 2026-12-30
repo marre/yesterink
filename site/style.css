@@ -10,3 +10,9 @@ figure{margin:0}img{display:block;width:100%;height:auto}.hero{background:white;
 figcaption{padding:8px 0}.story{font:1.3rem/1.6 Georgia,serif;max-width:65ch}details{max-width:75ch;border-top:1px solid var(--line);padding-top:16px}summary{cursor:pointer;font-weight:600}li{margin:16px 0}li p{margin:4px 0}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}.edition{display:flex;flex-direction:column;gap:4px;text-decoration:none}.edition img{border:1px solid var(--line)}.edition:hover strong{text-decoration:underline}
 footer{padding:20px 0;border-top:1px solid var(--line)}#freshness{padding:12px;border:1px solid var(--line);font-size:.9rem}
+
+h2{font:normal clamp(1.5rem,3vw,2.25rem)/1.2 Georgia,serif;letter-spacing:-.02em;margin:0 0 20px}
+.day-heading{margin-bottom:16px}.day-heading p{margin:4px 0}.edition-time{font-size:.85rem;color:var(--muted)}
+.day-more,.archive-month{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:16px}
+.gallery{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.day-card strong time{font-size:1rem;color:var(--ink)}.archive-months{flex-wrap:wrap;margin:20px 0;gap:8px 20px}
