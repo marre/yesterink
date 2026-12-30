@@ -6,4 +6,4 @@ The publisher owns `../site/archive.json` and all immutable edition assets, plus
 
 Routes retain `index.html`, `archive.html`, `days/<date>/index.html` and `editions/<id>/index.html` under the GitHub Pages base `/yesterink/`. The publisher's ordering is authoritative; legacy entries have no fabricated timestamps. No migration of existing image files.
 
-Use Node 24. Run `npm install`, `npm run dev` or `npm run build`. Build requires a published archive (an empty archive.json is valid). For test fixtures set YESTERINK_ARCHIVE_DIR to an absolute alternative archive directory. Run `python tests/verify_web.py site web/dist` from the repository root.
+Use Node 24. Run `npm ci`, `npm run dev` or `npm run build`. Build requires a published archive (an empty archive.json is valid). For test fixtures set YESTERINK_ARCHIVE_DIR to an absolute alternative archive directory. Run `python tests/verify_web.py site web/dist` from the repository root.

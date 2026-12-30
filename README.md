@@ -34,7 +34,7 @@ pip install -r requirements.txt
 python -m unittest discover -s tests
 python publish.py                       # optional, only to process incoming artwork
 cd web
-npm install
+npm ci
 npm run dev                            # /yesterink/
 npm run build                          # static web/dist, never rewrites site/
 cd ..
