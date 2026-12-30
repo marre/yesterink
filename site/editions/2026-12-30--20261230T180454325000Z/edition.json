@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-30",
+  "news_date": "2026-12-30",
+  "date_label": "Onsdag 30 december 2026",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Mycket moln",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+  },
+  "title": "Vinterlandskap med nya färdriktningar",
+  "story": "I en romantisk vinterdal från en tänkt framtid berättar färdvägar och skyltar om återvändande krigsfångar, förändringar i svensk skidsport och europeisk valutasamverkan. Motiven får egna korta rubriker som hjälper betraktaren att förstå sammanhanget.",
+  "styles": [
+    "Romantic landscape painting",
+    "Retro science fiction"
+  ],
+  "news": [
+    {
+      "headline": "700 krigsfångar utväxlade",
+      "summary": "Ryssland och Ukraina utväxlade 350 krigsfångar vardera under onsdagen, enligt AP och Reuters.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+        "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      ]
+    },
+    {
+      "headline": "Två svenskor missar Tour de Ski",
+      "summary": "Elina Rönnlund och Moa Lundgren behöver stå över på grund av sjukdom. Elin Henriksson och Märta Rosenberg ersätter dem i den svenska truppen.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.svt.se/sport/langdskidor/svenskt-sjukdomskaos-tva-hoppar-av-tour-de-ski",
+        "https://next.sr.se/artikel/svenska-sjukdomar-tva-tvingas-hoppa-av-tour-de-ski"
+      ]
+    },
+    {
+      "headline": "Ungern planerar tidtabell för euron",
+      "summary": "Finansminister András Kármán uppgav att regeringen och centralbanken under 2027 ska utforma en tidplan för landets anslutning till euroområdet.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/markets/europe/hungarys-government-central-bank-set-euro-timetable-2027-finance-minister-says-2026-12-30/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-30",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "a6c270402baa246a4559bdda788f90455bb26749f0d35cdc867d053585c29676",
+    "image": "editions/2026-12-30--20261230T180454325000Z/frame.bin",
+    "preview": "editions/2026-12-30--20261230T180454325000Z/art.png",
+    "edition_id": "2026-12-30--20261230T180454325000Z"
+  },
+  "image_model": "supplied"
+}
