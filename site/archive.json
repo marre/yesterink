@@ -7,6 +7,62 @@
       "text": "Stockholm · 3–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
     },
+    "title": "Mellan trösklar",
+    "story": "Rättens vågskål, en väg mot euron och en vädjan om samtal möts i ett stilla gårdsrum. Skarpa silhuetter mot regnets mjuka tusch visar hur beslut och förhoppningar tar form vid årets slut.",
+    "styles": [
+      "Ink wash",
+      "Stencil art"
+    ],
+    "news": [
+      {
+        "headline": "HD: Rätt att häkta 14-åring",
+        "summary": "Högsta domstolen slog på onsdagen fast att det i det aktuella ärendet fanns synnerliga skäl för den tidigare häktningen av en 14-årig flicka som misstänks för medhjälp till ett allvarligt brott. Beslutet gäller häktning, inte skuldfrågan.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/stockholm/hd-ratt-att-hakta-14-arig-flicka",
+          "https://www.svt.se/nyheter/lokalt/stockholm/nyheter-fran-dagen-30-december-sto0bd"
+        ]
+      },
+      {
+        "headline": "Ungern planerar tidtabell för euron",
+        "summary": "Ungerns finansminister uppgav att regeringen och centralbanken under 2027 avser utreda stegen mot euroinförande och göra en tidsplan. Något fastställt datum för valutabytet finns ännu inte.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.reuters.com/markets/europe/hungarys-government-central-bank-set-euro-timetable-2027-finance-minister-says-2026-12-30/"
+        ]
+      },
+      {
+        "headline": "Påven vädjar om Kuba-samtal",
+        "summary": "Påve Leo XIV uppmanade USA och Kuba till konstruktiva samtal och betonade den kubanska befolkningens välfärd, mänskliga rättigheter och nationell suveränitet.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.reuters.com/world/americas/pope-leo-calls-sincere-constructive-us-cuba-talks-after-airstrikes-2026-12-30/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "505f79790fd7e30818d44a76faf2593a1fb2fd64e13d365a6f12b28ded4f8095",
+      "image": "editions/2026-12-31--20261231T085819255000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T085819255000Z/art.png",
+      "edition_id": "2026-12-31--20261231T085819255000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-30",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
+      "text": "Stockholm · 3–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+    },
     "title": "På andra sidan väntan",
     "story": "En regnig station blir en plats för både saknad och återkomst. De oanvända skidorna, bussarna som för människor hem och mobilens låsta uppgifter sammanfogas till en bild av resor, förändring och integritet.",
     "styles": [
