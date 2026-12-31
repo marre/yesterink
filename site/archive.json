@@ -7,6 +7,63 @@
       "text": "Stockholm · 2–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036%2Cflik%3D0"
     },
+    "title": "Ett år på väg",
+    "story": "En liten värld i träsnitt där tre kuster möts i årets sista vågor. Nyckeln vid slottet markerar ett avslutat uppdrag, handelsfartyget bär på marknadens svängningar och lanternorna vid den japanska helgedomen lyser in ett nytt år.",
+    "styles": [
+      "Japanese woodcut",
+      "Isometric miniature world"
+    ],
+    "news": [
+      {
+        "headline": "Thornberg lämnar Hallands länsstyrelse",
+        "summary": "Anders Thornberg lämnar enligt den tidigare meddelade planen sitt uppdrag som landshövding den 31 december. Claes Lindgren är förordnad som vikarierande landshövding fram till en ny ordinarie utnämning.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.lansstyrelsen.se/halland/om-oss/nyheter-och-press/nyheter----halland/2026-10-05-anders-thornberg-slutar-som-landshovding-i-halland.html",
+          "https://www.lansstyrelsen.se/halland/om-oss/nyheter-och-press/nyheter----halland/2026-12-21-regeringen-har-utsett-vikarierande-landshovding-i-halland.html"
+        ]
+      },
+      {
+        "headline": "Kopparpriset svänger efter tullbesked",
+        "summary": "Kopparpriset steg som mest kraftigt på årets sista handelsdag efter beskedet om amerikanska importtullar från den 1 januari, men en stor del av uppgången avtog senare under dagen.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
+          "https://www.lse.co.uk/news/global-markets-oil-and-copper-jump-as-trump-imposes-tariffs-and-iran-speculation-grows-76yx66pz8oqmm5a.html"
+        ]
+      },
+      {
+        "headline": "Japan välkomnar 2027",
+        "summary": "Under den europeiska eftermiddagen gick Japan in i det nya året. I Tokyo förrättades traditionella reningsritualer vid Meijihelgedomen under årets sista dag.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "dff4396ae9fbb259b1043bf0fad71f53efab4c55304f596553e2f17776d1b1a2",
+      "image": "editions/2026-12-31--20261231T175729423000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T175729423000Z/art.png",
+      "edition_id": "2026-12-31--20261231T175729423000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-31",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
+      "text": "Stockholm · 2–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036%2Cflik%3D0"
+    },
     "title": "Ljus i regnet",
     "story": "En regnblank stad vid vattnet förvandlas till en lek med ljus och mörker. Nyårsfirandet i Stilla havet, en hotande storm över franska järnvägar och Stockholms uppmärksamma blick mot kvällshimlen samsas i en bild om resor, förväntningar och trygghet.",
     "styles": [
