@@ -7,6 +7,63 @@
       "text": "Stockholm · 3–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
     },
+    "title": "Föremål i förskjutning",
+    "story": "Vid årets slut möts idrottens framgångar, räntepolitikens vägval och bilindustrins omställning i ett geometriskt stilleben. Regnets prickar sveper samman föremålen till en bild av rörelse och förändring.",
+    "styles": [
+      "Cubism",
+      "Pointillism"
+    ],
+    "news": [
+      {
+        "headline": "JVM: Sverige slog Tyskland",
+        "summary": "Juniorkronorna tog sin andra seger i gruppspelet genom att slå Tyskland med 2–1 natten till onsdagen, svensk tid.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.nhl.com/sv/news/andra-raka-segern-foer-sverige-efter-rysare-mot-tyskland",
+          "https://www.svt.se/nyheter/inrikes/30-december-nattens-nyheter-cbifzf"
+        ]
+      },
+      {
+        "headline": "Fed ser fler räntehöjningar",
+        "summary": "Protokollet från Federal Reserves decembermöte offentliggjordes på onsdagen. Nästan alla deltagare bedömde att ytterligare räntehöjningar under 2027 kunde bli lämpliga utifrån sina huvudscenarier.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+          "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+        ]
+      },
+      {
+        "headline": "Ford utser ny Kinachef",
+        "summary": "Ford meddelade att Bo Yang blir företagets chef för Kina från årsskiftet, med ansvar för bland annat strategin och samordningen av samriskföretagen.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.reuters.com/business/autos-transportation/ford-names-new-china-president-accelerate-transformation-2026-12-30/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "aed885f99653dcc615f9c2aa0fd50f2706383730b56abf0002c4a7ed4ce584a8",
+      "image": "editions/2026-12-31--20261231T070309203000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T070309203000Z/art.png",
+      "edition_id": "2026-12-31--20261231T070309203000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-30",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
+      "text": "Stockholm · 3–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+    },
     "title": "Regnet vid stationen",
     "story": "Regndroppar och reflektioner binder samman ett stationskafé och en stad i rörelse. I konturerna framträder berättelser om mänsklig frihet, rätt och skyddet för personuppgifter.",
     "styles": [
