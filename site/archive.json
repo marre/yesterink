@@ -5,6 +5,63 @@
     "date_label": "Torsdag 31 december 2026",
     "weather": {
       "text": "Stockholm · 2–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+    },
+    "title": "Tolvslaget och vardagen",
+    "story": "På en tänkt betongterrass möts nyårsfestens ljus och det mödosamma arbetet som fortsätter in i nästa år. En industriell transportbana leder mot en väldig klocka, medan en övergiven fåtölj påminner om dem som ännu inte kan återvända hem.",
+    "styles": [
+      "Editorial satire",
+      "Brutalism"
+    ],
+    "news": [
+      {
+        "headline": "Äldreboende fortsatt evakuerat efter brand",
+        "summary": "Kontorsbyggnaden som brann i Löddeköpinge under natten är förstörd. På nyårsafton är det fortfarande oklart när de evakuerade från det närliggande äldreboendet kan återvända.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/skane/dagen-efter-storbranden-i-loddekopinge-det-var-en-jakla-small",
+          "https://omni.se/byggnaden-totalforstord-i-branden-det-brann-satan/a/JnEkRX"
+        ]
+      },
+      {
+        "headline": "Sydney firar in 2027",
+        "summary": "Sydney välkomnade 2027 med ett stort fyrverkeri över hamnen. Auckland och Stilla havets öar hade redan gått in i det nya året.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02",
+          "https://www.reuters.com/world/china/world-welcome-2027-with-fireworks-hopes-peace-2026-12-31/"
+        ]
+      },
+      {
+        "headline": "Kinas industri under fortsatt press",
+        "summary": "Dagens kinesiska inköpschefsindex för tillverkningsindustrin visar fortsatt nedgång för tredje månaden i följd trots att produktionen har tagit fart.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "b89c5fefa8bc7a2f0cc88017646d313cdadf161c2dba6915366109b14ceead61",
+      "image": "editions/2026-12-31--20261231T160231277000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T160231277000Z/art.png",
+      "edition_id": "2026-12-31--20261231T160231277000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-31",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
+      "text": "Stockholm · 2–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos"
     },
     "title": "Vid årets brytpunkt",
