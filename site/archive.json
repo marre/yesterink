@@ -4,6 +4,63 @@
     "news_date": "2026-12-30",
     "date_label": "Torsdag 31 december 2026",
     "weather": {
+      "text": "Stockholm · 3–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+    },
+    "title": "Regnet vid stationen",
+    "story": "Regndroppar och reflektioner binder samman ett stationskafé och en stad i rörelse. I konturerna framträder berättelser om mänsklig frihet, rätt och skyddet för personuppgifter.",
+    "styles": [
+      "Silhouette art",
+      "Impressionism"
+    ],
+    "news": [
+      {
+        "headline": "HD: Rätt att häkta 14-åring",
+        "summary": "Högsta domstolen bedömde att synnerliga skäl fanns för den tidigare häktningen av en 14-årig misstänkt och betonade de stränga krav som gäller i sådana fall.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.domstol.se/nyheter/2026/12/synnerliga-skal-har-funnits-att-hakta-en-14-aring/"
+        ]
+      },
+      {
+        "headline": "700 krigsfångar utväxlade",
+        "summary": "Under onsdagen utväxlade Ryssland och Ukraina 350 krigsfångar från vardera sidan.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+          "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+        ]
+      },
+      {
+        "headline": "Meta backar om italiensk bot",
+        "summary": "Italiens integritetsmyndighet och Meta bekräftade att företaget drar tillbaka sitt överklagande av en sanktionsavgift på 25 miljoner euro för insamling av användaruppgifter i samband med valet 2022.",
+        "event_date": "2026-12-30",
+        "sources": [
+          "https://www.reuters.com/technology/meta-drops-appeal-against-25-million-fine-italy-election-data-collection-2026-12-30/",
+          "https://www.marketscreener.com/news/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-regulator-says-ce7959d8de8df521"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "69fc98067f150a2f53a36a940b5fc4ed3cd30aa7f15c8b3a4392eac02b7b623e",
+      "image": "editions/2026-12-31--20261231T045906466000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T045906466000Z/art.png",
+      "edition_id": "2026-12-31--20261231T045906466000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-30",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
       "text": "Stockholm · 2–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos"
     },
