@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "news_date": "2026-12-31",
+  "date_label": "Torsdag 31 december 2026",
+  "weather": {
+    "text": "Stockholm · 2–4 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Årets sista scen",
+  "story": "En liten skuggteater fångar tre av nyårsaftonens förändringar: ett regionalt tv-namn går i graven, hundratals fångar får återvända hem och en fabrik står och väntar på beställningar. Ljuset bakom papperskulisserna antyder att en ny akt snart börjar.",
+  "styles": [
+    "Shadow theatre",
+    "Diorama"
+  ],
+  "news": [
+    {
+      "headline": "SVT Helsingborgs sista sändning",
+      "summary": "På nyårsaftons morgon skulle den sista tv-sändningen under namnet SVT Nyheter Helsingborg äga rum enligt SVT:s besked om sammanslagningen. Bevakningen av nordvästra Skåne fortsätter inom SVT Nyheter Skåne.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/skane/varumarket-svt-nyheter-helsingborg-blir-en-del-av-skane"
+      ]
+    },
+    {
+      "headline": "700 fler krigsfångar utväxlade",
+      "summary": "Ryssland och Ukraina utväxlade ytterligare 350 krigsfångar vardera i Belarus under torsdagen samtidigt som nyårsvapenvilan inleddes. Båda länderna har anklagat varandra för överträdelser.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+        "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+      ]
+    },
+    {
+      "headline": "Kinas industri fortsätter krympa",
+      "summary": "Kinas statistikmyndighets inköpschefsindex för tillverkningsindustrin, som presenterades den 31 december, visade fortsatt svaga förhållanden i december. Svag efterfrågan tyngde industrin även om vissa branscher expanderade.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-31",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "16528312392337531fc9c1e38b666aa27ec8188cce9374b00480f7e828eb6a9a",
+    "image": "editions/2026-12-31--20261231T135851239000Z/frame.bin",
+    "preview": "editions/2026-12-31--20261231T135851239000Z/art.png",
+    "edition_id": "2026-12-31--20261231T135851239000Z"
+  },
+  "image_model": "supplied"
+}
