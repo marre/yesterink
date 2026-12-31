@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-31",
+  "news_date": "2026-12-30",
+  "date_label": "Torsdag 31 december 2026",
+  "weather": {
+    "text": "Stockholm · 3–4 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+  },
+  "title": "På andra sidan väntan",
+  "story": "En regnig station blir en plats för både saknad och återkomst. De oanvända skidorna, bussarna som för människor hem och mobilens låsta uppgifter sammanfogas till en bild av resor, förändring och integritet.",
+  "styles": [
+    "Black-and-white manga",
+    "Ink wash"
+  ],
+  "news": [
+    {
+      "headline": "Två svenskor missar Tour de Ski",
+      "summary": "Elina Rönnlund och Moa Lundgren lämnar återbud på grund av sjukdom. Elin Henriksson och Märta Rosenberg ersätter dem inför premiären på nyårsdagen.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.svt.se/sport/langdskidor/svenskt-sjukdomskaos-tva-hoppar-av-tour-de-ski",
+        "https://nyheter24.se/sport/1542416-sjukdomskaos-tva-svenska-avhopp-fran-tour-de-ski"
+      ]
+    },
+    {
+      "headline": "700 krigsfångar utväxlade",
+      "summary": "Ryssland och Ukraina utväxlade vardera 350 krigsfångar under onsdagen i Belarus. Ytterligare en utväxling var planerad till torsdagen.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+        "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      ]
+    },
+    {
+      "headline": "Meta backar om italiensk bot",
+      "summary": "Meta och Italiens dataskyddsmyndighet bekräftade på onsdagen att företaget inte längre överklagar en bot på 25 miljoner euro, som utfärdades 2024 för insamling av användaruppgifter i samband med valet 2022.",
+      "event_date": "2026-12-30",
+      "sources": [
+        "https://www.reuters.com/technology/meta-drops-appeal-against-25-million-fine-italy-election-data-collection-2026-12-30/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-31",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "6bed32d6a4b907ff6b3faedc779073a3b7f924d247583d27302f4cd45812fbd1",
+    "image": "editions/2026-12-31--20261231T080254336000Z/frame.bin",
+    "preview": "editions/2026-12-31--20261231T080254336000Z/art.png",
+    "edition_id": "2026-12-31--20261231T080254336000Z"
+  },
+  "image_model": "supplied"
+}
