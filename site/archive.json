@@ -7,6 +7,63 @@
       "text": "Stockholm · 2–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036%2Cflik%3D0"
     },
+    "title": "De som vakar",
+    "story": "Årets sista bild handlar om att vaka över andra. Ett hundvänligt väntrum och en upplyst larmcentral står i förgrunden, medan ett avlägset snölandskap öppnar sig mot räddningsarbetet i Kashmir. Blyertsens fina linjer möter kritans mjuka ljus.",
+    "styles": [
+      "Pencil drawing",
+      "Chalk illustration"
+    ],
+    "news": [
+      {
+        "headline": "SOS Alarm rustar för nyårsnatten",
+        "summary": "SOS Alarm räknar med ett högt tryck på larmcentralerna under nyårsdygnet, med uppemot 15 000 nödsamtal enligt dagens rapportering.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://omni.se/tusentals-vantas-ringa-112-under-nyarsnatten-hektiskt/a/6Pkxd0",
+          "https://via.tt.se/pressmeddelande/4688043/tre-ganger-fler-samtal-till-112-under-nyarsnatten?lang=sv&publisherId=3236835"
+        ]
+      },
+      {
+        "headline": "Skavsta öppnar för nyårsrädda hundar",
+        "summary": "Enligt den aviserade planen välkomnar Skavsta flygplats i kväll hundar och deras ägare till terminalen för ett nyårsfirande på avstånd från fyrverkerier.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.svt.se/nyheter/lokalt/sormland/har-far-hundar-fira-nyar-utan-fyrverkerier-inne-pa-flygplatsen"
+        ]
+      },
+      {
+        "headline": "Räddningsarbete efter lavin i Kashmir",
+        "summary": "En lavin som tidigare drabbade en isolerad by i indiska Kashmir blev känd i dag. Räddningsarbete pågår under svåra förhållanden efter det kraftiga snöfallet.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+          "https://indianexpress.com/article/india/gurez-avalanche-bandipora-kashmir-bodies-recovered-toll-fear-11028568/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2026-12-31",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "f4b74f315f12054ce78a11747bce3d65c6f3947dbc8673ff880b3a371d5e15fb",
+      "image": "editions/2026-12-31--20261231T185613459000Z/frame.bin",
+      "preview": "editions/2026-12-31--20261231T185613459000Z/art.png",
+      "edition_id": "2026-12-31--20261231T185613459000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2026-12-31",
+    "news_date": "2026-12-31",
+    "date_label": "Torsdag 31 december 2026",
+    "weather": {
+      "text": "Stockholm · 2–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036%2Cflik%3D0"
+    },
     "title": "Ett år på väg",
     "story": "En liten värld i träsnitt där tre kuster möts i årets sista vågor. Nyckeln vid slottet markerar ett avslutat uppdrag, handelsfartyget bär på marknadens svängningar och lanternorna vid den japanska helgedomen lyser in ett nytt år.",
     "styles": [
