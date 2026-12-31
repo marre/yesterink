@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "news_date": "2026-12-31",
+  "date_label": "Torsdag 31 december 2026",
+  "weather": {
+    "text": "Stockholm · 2–4 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos"
+  },
+  "title": "Vid årets brytpunkt",
+  "story": "En stram geometrisk blyertsteckning där vintervägen, handelsvarorna och en fredsduva möts i årets sista skymning. Väglagets osäkra yta och metallens stigande värde kontrasterar mot hoppet om ett tillfälligt uppehåll i kriget.",
+  "styles": [
+    "Bauhaus",
+    "Pencil drawing"
+  ],
+  "news": [
+    {
+      "headline": "SMHI varnar för ishalka",
+      "summary": "Under nyårsafton gäller gul varning för plötslig ishalka längs delar av Gävleborgs och södra Västernorrlands kustland.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.smhi.se/vader/prognoser-och-varningar/varningar-och-meddelanden/varningar",
+        "https://www.aftonbladet.se/nyheter/a/aGWgWE/ishalka-i-nyarstrafiken-ta-det-lugnt"
+      ]
+    },
+    {
+      "headline": "Kopparpriset rusar efter tullbesked",
+      "summary": "Kopparpriset steg kraftigt på årets sista handelsdag efter beskedet om amerikanska importtullar på raffinerad koppar från den 1 januari.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
+        "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/"
+      ]
+    },
+    {
+      "headline": "Nyårsvapenvila inleds i Ukraina",
+      "summary": "En två dagar lång överenskommen vapenvila började på torsdagen samtidigt som ytterligare 700 krigsfångar utväxlades. En varaktig fred har ännu inte uppnåtts.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+        "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2026-12-31",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "8844f70f630f7c244361d8a5966354e75cc021ddb1501a26161ef2f9d2d9f3c3",
+    "image": "editions/2026-12-31--20261231T150440721000Z/frame.bin",
+    "preview": "editions/2026-12-31--20261231T150440721000Z/art.png",
+    "edition_id": "2026-12-31--20261231T150440721000Z"
+  },
+  "image_model": "supplied"
+}
