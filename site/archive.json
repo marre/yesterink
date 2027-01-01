@@ -1,5 +1,63 @@
 [
   {
+    "date": "2027-01-01",
+    "news_date": "2026-12-31",
+    "date_label": "Fredag 1 januari 2027",
+    "weather": {
+      "text": "Stockholm · 0–3 °C · Lätt regnskur",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos"
+    },
+    "title": "På andra sidan året",
+    "story": "Årets första morgonbild låter gårdagens händelser mötas i ett drömlikt landskap av vridna perspektiv. En isig väg, en nätbutik vars varor upplöses i pixlar och en öppen passage för återvändande människor bildar en berättelse om hur skilda världar kan förbindas och stängas.",
+    "styles": [
+      "Surrealism",
+      "Optical art"
+    ],
+    "news": [
+      {
+        "headline": "Ishalka präglade nyårstrafiken",
+        "summary": "Under nyårsafton gällde en gul varning för plötslig ishalka längs delar av södra Norrlandskusten. SMHI och polisen uppmanade trafikanter att vara försiktiga.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.aftonbladet.se/nyheter/a/aGWgWE/ishalka-i-nyarstrafiken-ta-det-lugnt",
+          "https://www.smhi.se/vader/prognoser-och-varningar/varningar-och-meddelanden/varningar"
+        ]
+      },
+      {
+        "headline": "Miljardbortfall för Woolworths efter cyberattack",
+        "summary": "Den australiska matkedjan uppgav på nyårsafton att tidigare cyberangrepp orsakat omkring en miljard australiska dollar i utebliven försäljning den 8–30 december.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/world/asia-pacific/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million-2026-12-30/",
+          "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+        ]
+      },
+      {
+        "headline": "700 fler krigsfångar utväxlade",
+        "summary": "Ukraina och Ryssland genomförde ytterligare en fångutväxling på nyårsafton, med 350 personer från vardera sidan.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a",
+          "https://www.investing.com/news/world-news/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged-5108815"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "93b770333d42d639a196c6dbf108ae63a5c26eb1d4bf8d54c9f179b6321a54b0",
+      "image": "editions/2027-01-01--20270101T040229312000Z/frame.bin",
+      "preview": "editions/2027-01-01--20270101T040229312000Z/art.png",
+      "edition_id": "2027-01-01--20270101T040229312000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
     "date": "2026-12-31",
     "news_date": "2026-12-31",
     "date_label": "Torsdag 31 december 2026",
