@@ -7,6 +7,63 @@
       "text": "Stockholm · 1–3 °C · Lätt regnskur",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
     },
+    "title": "Gårdar mellan bergen",
+    "story": "En fantasifull arkitekturskiss i miniatyrmåleriets anda förenar tre gårdar och olika former av ansvar. Ett öppet mötesrum antyder diplomatins möjligheter, ett öde skrivbord ett avslutat ämbete och de snötäckta taken i fjärran ett svårt pågående räddningsarbete.",
+    "styles": [
+      "Persian miniature painting",
+      "Architectural sketch"
+    ],
+    "news": [
+      {
+        "headline": "Iran öppnar för regionala samtal",
+        "summary": "Irans utrikesdepartement meddelade på nyårsafton att Teheran planerar att bjuda in länder i regionen till samtal, samtidigt som konflikten med USA fortfarande är olöst.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        ]
+      },
+      {
+        "headline": "Hallands landshövding lämnade sitt uppdrag",
+        "summary": "Den 31 december var den enligt tidigare besked sista dagen för Anders Thornberg som landshövding i Halland. Claes Lindgren är utsedd till vikarie.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.lansstyrelsen.se/halland/om-oss/nyheter-och-press/nyheter----halland/2026-10-05-anders-thornberg-slutar-som-landshovding-i-halland.html",
+          "https://www.lansstyrelsen.se/halland/om-oss/nyheter-och-press/nyheter----halland/2026-12-21-regeringen-har-utsett-vikarierande-landshovding-i-halland.html"
+        ]
+      },
+      {
+        "headline": "Räddningsarbete efter lavin i Kashmir",
+        "summary": "På nyårsafton blev omfattningen av lavinkatastrofen i en avlägsen by i indiska Kashmir känd. Räddningsinsatserna försvårades av snö och dåligt väder.",
+        "event_date": "2026-12-31",
+        "sources": [
+          "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
+          "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "19200213b79ce98bb91f6616a79efd78cfe61e1239ec8b2436ec92482f05d1f0",
+      "image": "editions/2027-01-01--20270101T060006810000Z/frame.bin",
+      "preview": "editions/2027-01-01--20270101T060006810000Z/art.png",
+      "edition_id": "2027-01-01--20270101T060006810000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2027-01-01",
+    "news_date": "2026-12-31",
+    "date_label": "Fredag 1 januari 2027",
+    "weather": {
+      "text": "Stockholm · 1–3 °C · Lätt regnskur",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+    },
     "title": "Världens avtryck",
     "story": "Ett linoleumtryck påminner om en skolatlas från ett annat århundrade. Över tre väderstreck reser sig snöstormens virvlar, börsens nedåtgående kurvor och fastighetskrisens tomma hus. Havets skurna linjer binder samman motiven.",
     "styles": [
