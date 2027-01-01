@@ -1,0 +1,44 @@
+{
+  "date": "2027-01-01",
+  "news_date": "2027-01-01",
+  "date_label": "Fredag 1 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–4 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Ljus i skuggorna",
+  "story": "På en gata där vintern drar in över Sverige står tre frågor om omsorg bredvid varandra: hur vi tar oss hem i snön, hur nästa generation skyddas mot tobak och hur fred kan få företräde framför makt. Ljuset från en port vandrar genom de skurna papperslagren.",
+  "styles": [
+    "Film noir",
+    "Paper cutting"
+  ],
+  "news": [
+    {
+      "headline": "Snöfall stör nyårstrafiken",
+      "summary": "Under nyårsdagen drog ett kraftigt snöfall in över Mellansverige. SMHI varnar för trafikproblem, svårframkomliga vägar och risk för förseningar i kollektivtrafiken.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-trafiklaget",
+        "https://www.aftonbladet.se/nyheter/a/53nPjm/smhi-utfardar-gul-varning-upp-till-15-centimeter-sno"
+      ]
+    },
+    {
+      "headline": "Brittiskt tobaksförbud för nya generationer",
+      "summary": "Storbritanniens förbud mot försäljning av tobak till personer födda 1 januari 2009 eller senare trädde i kraft på nyårsdagen. Gränsen följer födelseåret i stället för en fast åldersgräns.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+        "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Påven vädjar om fred",
+      "summary": "På världsfredsdagen uppmanade påve Leo XIV människor att avstå från strävan efter överlägsenhet och i stället verka för fred, frihet och gemenskap.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/pope-warns-against-worship-power-new-year-homily-2027-01-01/",
+        "https://apnews.com/article/9bdcf30fff210d6ae6b4afd7a1949c61"
+      ]
+    }
+  ]
+}
