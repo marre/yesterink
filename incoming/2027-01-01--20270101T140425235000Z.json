@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "news_date": "2027-01-01",
+  "date_label": "Fredag 1 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–4 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+  },
+  "title": "Nya gränser i vardagen",
+  "story": "Vid årets första port möter gamla vanor nya regler. En gård får plats för återvinning, kinesiska bilar stannar inför en ny handelsgräns och en svensk hockeytröja vilar efter nattens förlust. Ett regnvått framtidskvarter visar hur stora beslut får konkreta avtryck.",
+  "styles": [
+    "Architectural sketch",
+    "Retro science fiction"
+  ],
+  "news": [
+    {
+      "headline": "Nya krav på nära återvinning",
+      "summary": "Från 1 januari ska kommunerna ha infört fastighetsnära insamling av hushållens förpackningsavfall. Utbyggnaden är fortfarande försenad i flera kommuner.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/kommuners-insamling-av-forpackningsavfall-fran-hushall-och-vissa-verksamheter/fastighetsnara-insamling",
+        "https://omni.se/sopkrav-och-abort-i-hemmet-har-ar-arets-nya-lagar/a/oM6j70"
+      ]
+    },
+    {
+      "headline": "Kina lovar svar på bilförbud",
+      "summary": "Kina lovade på fredagen motåtgärder mot den nya amerikanska lag som utestänger kinesiska bilar från USA:s marknad till åtminstone 2042.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Sverige föll 2–6 mot USA",
+      "summary": "Juniorkronorna förlorade nattens avslutande gruppspelsmatch i JVM med 2–6 mot USA. Sverige slutade trea i gruppen och möter Tjeckien i kvartsfinal.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://omni.se/svensk-kollaps-mot-usa-i-jvm-expert-rasar-mot-domarna/a/kM3AwL",
+        "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander?inlagg=78e980a070ecaf786cc90c94e6aeac93&lokalmeny=1"
+      ]
+    }
+  ]
+}
