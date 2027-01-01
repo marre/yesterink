@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "news_date": "2026-12-31",
+  "date_label": "Fredag 1 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–4 °C · Lätt regn",
+    "source": "https://wpt-a.smhi.se/weather-page/"
+  },
+  "title": "Det som måste bära",
+  "story": "I en vintervärld av små modeller möts den skånska byn som väntar på att vardagen ska återvända, den svenska backhopparen på väg över snön och Kinas ekonomiska framtidstro. De tre berättelserna binds samman av ett mjukt dagsljus och den sköra balansen mellan trygghet och framåtrörelse.",
+  "styles": [
+    "Impressionism",
+    "Diorama"
+  ],
+  "news": [
+    {
+      "headline": "Äldreboendet fortsatt evakuerat efter brand",
+      "summary": "Under nyårsaftonen hade de boende ännu inte kunnat återvända till äldreboendet i Löddeköpinge, trots att räddningstjänsten lyckades skydda det vid nattens storbrand.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.aftonbladet.se/nyheter/a/2v3EJ4/knutpunkten-brann-ner-i-natt-ett-tomrum",
+        "https://omni.se/byggnaden-totalforstord-i-branden-det-brann-satan/a/JnEkRX"
+      ]
+    },
+    {
+      "headline": "Westman fyra i Garmisch",
+      "summary": "Frida Westman slutade fyra i damernas världscuptävling i stora backen i Garmisch-Partenkirchen på nyårsaftonen, strax utanför prispallen.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.svt.se/sport/backhoppning/frida-westman-nara-pallen-i-garmisch-partenkirchen",
+        "https://www.fis-ski.com/DB/general/athlete-biography.html?competitorid=201394&listid=&sectorcode=JP"
+      ]
+    },
+    {
+      "headline": "Xi väntar 4,6 procents tillväxt",
+      "summary": "Kinas president Xi Jinping sade på nyårsaftonen att landets viktigaste ekonomiska mål för 2026 hade uppnåtts och att årets tillväxt väntades bli omkring 4,6 procent. Det är en bedömning, inte ett slutligt BNP-utfall.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/"
+      ]
+    }
+  ]
+}
