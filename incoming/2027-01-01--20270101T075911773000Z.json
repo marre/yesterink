@@ -1,0 +1,44 @@
+{
+  "date": "2027-01-01",
+  "news_date": "2026-12-31",
+  "date_label": "Fredag 1 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Pulsen vid årsskiftet",
+  "story": "Natten vibrerar av förväntan. Medan ljusen når himlen över Taipei och Europas börser summerar ännu ett uppgångsår förbereder sig de svenska larmcentralerna för nyårsdygnets många samtal. Tre olika rytmer möts i ett stadslandskap där ljud och ljus får fysisk form.",
+  "styles": [
+    "Futurism",
+    "Magical realism"
+  ],
+  "news": [
+    {
+      "headline": "SOS Alarm rustade för nyår",
+      "summary": "Inför nyårsnatten räknade SOS Alarm med kraftigt ökat tryck på 112 och förberedde sig på upp till 15 000 nödsamtal under hela nyårsdygnet.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://omni.se/tusentals-vantas-ringa-112-under-nyarsnatten-hektiskt/a/6Pkxd0",
+        "https://via.tt.se/pressmeddelande/4688043/tre-ganger-fler-samtal-till-112-under-nyarsnatten?lang=sv&publisherId=3236835"
+      ]
+    },
+    {
+      "headline": "Europeiska börser steg under 2026",
+      "summary": "Vid årets sista handelsdag noterades det breda europeiska aktieindexet STOXX 600 för en uppgång på knappt 12 procent under 2026, trots en liten nedgång under själva dagen.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://new.streetinsider.com/Reuters/European%2Bstocks%2Bmuted%2Bin%2Byear-end%2Btrade%3B%2Bset%2Bfor%2Byearly%2Bgain/27528816.html",
+        "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain"
+      ]
+    },
+    {
+      "headline": "Taipei firade in 2027",
+      "summary": "Årsskiftet nådde Taiwan på den svenska nyårsaftonens eftermiddag. Fyrverkerier lyste upp himlen längs skyskrapan Taipei 101.",
+      "event_date": "2026-12-31",
+      "sources": [
+        "https://news.sky.com/story/new-years-eve-latest-first-country-to-enter-2027-at-10am-as-thousands-queue-for-record-breaking-fireworks-13610194?postid=13130649",
+        "https://aapnews.aap.com.au/news/world-rings-in-2027-with-fireworks-and-celebrations"
+      ]
+    }
+  ]
+}
