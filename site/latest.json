@@ -6,8 +6,8 @@
   "grayscale_levels": 8,
   "format": "inkplate-gray4-v1",
   "size": 460800,
-  "sha256": "347769e7d91bd87df4938de72ea3bfa449c3526a41bc26f7a8d1c1978b55a354",
-  "image": "editions/2027-01-01--20270101T075911773000Z/frame.bin",
-  "preview": "editions/2027-01-01--20270101T075911773000Z/art.png",
-  "edition_id": "2027-01-01--20270101T075911773000Z"
+  "sha256": "d3e4a72a14493309d082099775f6c7f7b73b7d693bf5ec400485402ae390c87b",
+  "image": "editions/2027-01-01--20270101T085929164000Z/frame.bin",
+  "preview": "editions/2027-01-01--20270101T085929164000Z/art.png",
+  "edition_id": "2027-01-01--20270101T085929164000Z"
 }
