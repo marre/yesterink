@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-01",
+  "news_date": "2027-01-01",
+  "date_label": "Fredag 1 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–3 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036%2Cflik%3D0"
+  },
+  "title": "När ljuset bryts",
+  "story": "Ett öppet fönster i en skola kontrasterar mot stormens mörklagda franska kvarter. Längre bort vilar en bräcklig fredssymbol mellan Ryssland och Ukraina. Med skurna former och milda gråtoner blir insyn, sårbarhet och förtroende delar av samma landskap.",
+  "styles": [
+    "1950s poster art",
+    "Stencil art"
+  ],
+  "news": [
+    {
+      "headline": "Offentlighetsprincip införs i friskolor",
+      "summary": "De nya reglerna om offentlighetsprincipen för juridiska personer som driver fristående förskolor, skolor och fritidshem börjar gälla den 1 januari. Allmänheten får rätt att begära ut handlingar enligt de nya bestämmelserna, med tillämpliga sekretessregler.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://data.riksdagen.se/dokument/hdc320260526ubu20",
+        "https://www.svt.se/nyheter/inrikes/har-ar-de-nya-lagarna-som-borjar-galla-1-januari-2027"
+      ]
+    },
+    {
+      "headline": "Stormen Eric slår mot Frankrike",
+      "summary": "Stormen Eric slog ut elen för omkring 400 000 franska hushåll på fredagen och medförde störningar i tåg- och flygtrafiken.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Parterna anklagar varandra för vapenvilebrott",
+      "summary": "Ryssland och Ukraina anklagade på nyårsdagen varandra för omfattande brott mot nyårsvapenvilan. Reuters kunde inte oberoende bekräfta parternas uppgifter.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+      ]
+    }
+  ]
+}
