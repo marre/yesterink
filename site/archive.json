@@ -7,6 +7,63 @@
       "text": "Stockholm · 1–4 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
     },
+    "title": "Rörelse och motstånd",
+    "story": "På en snötäckt station möter det stillastående tåget skidåkarnas fart. I en radio- och tv-sändning från Finland ryms samtidigt en blick mot framtiden där teknik och mänsklig omtanke behöver höra ihop. Linjerna skär genom vintern som spår mot ett nytt år.",
+    "styles": [
+      "Linocut",
+      "Retro science fiction"
+    ],
+    "news": [
+      {
+        "headline": "Dahlqvist vann Tour de Ski-sprinten",
+        "summary": "Maja Dahlqvist vann den klassiska sprinten i Les Rousses på Tour de Skis första dag, före Linn Svahn. Det blev en svensk dubbelseger.",
+        "event_date": "2027-01-01",
+        "sources": [
+          "https://www.svt.se/sport/langdskidor/maja-dahlqvist-vann-duell-med-linn-svahn",
+          "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a587d7a9-0333-41ba-9c62-b636ff65361d.pdf"
+        ]
+      },
+      {
+        "headline": "Elfel stoppade tåg i Mälardalen",
+        "summary": "På nyårsdagen stoppades tågtrafiken mellan Arboga och Kungsör/Köping av ett elfel. Ytterligare störningar påverkade bland annat förbindelsen Stockholm–Göteborg via Västerås.",
+        "event_date": "2027-01-01",
+        "sources": [
+          "https://www.trafikverket.se/trafikinformation/tag/?event=O270101-018",
+          "https://www.trafikverket.se/trafikinformation/meddelanden/?Counties=14&Filtertype=allMessages"
+        ]
+      },
+      {
+        "headline": "Stubb betonar teknik och medkänsla",
+        "summary": "Finlands president Alexander Stubb lyfte i sitt nyårstal möjligheterna med ny teknik och ekonomisk tillväxt, men framhöll att medkänslan måste bevaras även när AI och robotar förändrar samhället.",
+        "event_date": "2027-01-01",
+        "sources": [
+          "https://www.presidentti.fi/sv/republikens-president-alexander-stubbs-nyarstal-den-1-januari-2027/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2027-01-01",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "31e469d1dc4e6bd369fd5fb8814f09a5bf41a590fb15ab91315a4371dc47905f",
+      "image": "editions/2027-01-01--20270101T160228920000Z/frame.bin",
+      "preview": "editions/2027-01-01--20270101T160228920000Z/art.png",
+      "edition_id": "2027-01-01--20270101T160228920000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2027-01-01",
+    "news_date": "2027-01-01",
+    "date_label": "Fredag 1 januari 2027",
+    "weather": {
+      "text": "Stockholm · 1–4 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/Stockholm/2673730"
+    },
     "title": "Ljus i skuggorna",
     "story": "På en gata där vintern drar in över Sverige står tre frågor om omsorg bredvid varandra: hur vi tar oss hem i snön, hur nästa generation skyddas mot tobak och hur fred kan få företräde framför makt. Ljuset från en port vandrar genom de skurna papperslagren.",
     "styles": [
