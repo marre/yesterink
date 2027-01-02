@@ -1,0 +1,44 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-02",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regn",
+    "source": "https://wpt-a.smhi.se/weather-page/"
+  },
+  "title": "Mellan is och öppet hav",
+  "story": "Vid gränsen mellan stormigt hav och den blanka isen speglas dagens berättelser om räddning, regler och försök till fred. Ett avlägset samtalsbord står i en paviljong när vinden lägger sig.",
+  "styles": [
+    "Romantic landscape painting",
+    "Magical realism"
+  ],
+  "news": [
+    {
+      "headline": "Besättning räddad utanför Danmark",
+      "summary": "Besättningsmän evakuerades under natten till lördagen från ett tankfartyg som börjat brinna utanför Hirtshals. Tidigt på lördagen rapporterades branden släckt.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/nyheter/utrikes/tankfartyg-i-brand-utanfor-danmark-besattningen-evakueras",
+        "https://www.dailynorthern.com/43765/fire-on-tanker-off-hirtshals-extinguished-crew-safe/"
+      ]
+    },
+    {
+      "headline": "Kina kräver stopp för Irankriget",
+      "summary": "Kinas utrikesdepartement fördömde på lördagen de förnyade amerikanska och israeliska angreppen mot Iran och uppmanade till ett omedelbart slut på militära operationer.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.mfa.gov.cn/eng/xw/fyrbt/",
+        "https://www.devdiscourse.com/article/international/4027743-china-condemns-us-and-israeli-strikes-calls-for-a-halt-to-military-operations"
+      ]
+    },
+    {
+      "headline": "Carlsson fick märkligt NHL-mål",
+      "summary": "Leo Carlsson tilldelades ett mål utan nätträff när Anaheim vann med 3–1 mot New Jersey i nattens NHL-match, sedan en motspelare kastat sin klubba.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://texttv.nu/303/carlsson-avgjorde-med-udda-mal-37568672",
+        "https://nyaallehanda.se/sport/hughes-kastade-klubban-och-gav-carlsson-ett-mal-utan-nattraff"
+      ]
+    }
+  ]
+}
