@@ -7,6 +7,63 @@
       "text": "Stockholm · 1–2 °C · Lätt regn",
       "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
     },
+    "title": "Ett ögonblick av andrum",
+    "story": "En stadsgata omvandlas till ett skidspår och en blomsterprocession. Mellan stegen och hjulen står ett tomt förhandlingsbord, en påminnelse om att även världens konflikter behöver ett andrum.",
+    "styles": [
+      "Graphic novel",
+      "Charcoal drawing"
+    ],
+    "news": [
+      {
+        "headline": "Leo Johansson tog pallplats",
+        "summary": "Vid herrarnas masstart i Tour de Ski blev Leo Johansson trea efter en spurtduell. Det var hans bästa individuella placering i världscupen dittills.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://www.svt.se/sport/langdskidor/leo-johanssons-succe-pa-pallen-i-masstarten"
+        ]
+      },
+      {
+        "headline": "EU vädjar om Iransamtal",
+        "summary": "Europeiska rådets och kommissionens ordförande uppmanade den 2 januari alla parter att visa återhållsamhet och återgå till diplomatiska samtal om Iran.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://www.consilium.europa.eu/en/press/press-releases/2027/01/02/statement-by-president-costa-and-president-von-der-leyen-on-the-situation-in-the-middle-east/",
+          "https://www.reuters.com/world/middle-east/eu-says-escalation-middle-east-threatens-global-peace-urges-return-diplomacy-2027-01-02/"
+        ]
+      },
+      {
+        "headline": "Rosparaden genomförs efter stormen",
+        "summary": "Pasadenas uppskjutna nyårsparad med blomsterprydda vagnar kom igång på lördagen under ett uppehåll i det svåra ovädret.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://www.aol.com/articles/rose-parade-underway-amid-lull-162553000.html",
+          "https://tournamentofroses.com/event/rose-parade/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2027-01-02",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "a70e8ac53b63440f198e8e6277964357aec1e3de0a8c25ce24419531327dd2a9",
+      "image": "editions/2027-01-02--20270102T180510388000Z/frame.bin",
+      "preview": "editions/2027-01-02--20270102T180510388000Z/art.png",
+      "edition_id": "2027-01-02--20270102T180510388000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2027-01-02",
+    "news_date": "2027-01-02",
+    "date_label": "Lördag 2 januari 2027",
+    "weather": {
+      "text": "Stockholm · 1–2 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+    },
     "title": "Rörelse i nya riktningar",
     "story": "Raka linjer och koncentriska bågar binder samman en skog, en fotbollsplan och en blomsterprocession. Tre olika förflyttningar tar form i en värld präglad av förändring och omställning.",
     "styles": [
