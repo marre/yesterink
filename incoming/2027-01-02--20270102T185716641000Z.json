@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-02",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–2 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+  },
+  "title": "Balanspunkter",
+  "story": "En sammanhängande värld av etsade bågar och geometriska former. Ett hopp över alperna, en låst dörr till vården och en mätare för bränsle rör sig kring samma axel: vardagens känsliga balans.",
+  "styles": [
+    "Linocut",
+    "Bauhaus"
+  ],
+  "news": [
+    {
+      "headline": "Westman fortsatt trea totalt",
+      "summary": "Frida Westman blev femma i lördagens backhoppning i Innsbruck och behåller tredjeplatsen i den tysk-österrikiska backhopparveckans sammandrag.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/sport/vintersport/vinterstudion-202627-nyheter-och-sandningar?inlagg=4609f3262d5767a42b7bdba23fb29a08"
+      ]
+    },
+    {
+      "headline": "Sydkorea rustar för energikris",
+      "summary": "Sydkoreas industriministerium bedömde på lördagen att den omedelbara effekten på landets energiförsörjning var begränsad, men förbereder sig för att krisen kring Iran kan bli långvarig.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.reuters.com/markets/commodities/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-2027-01-02/"
+      ]
+    },
+    {
+      "headline": "Skulder stänger tandvårdens dörrar",
+      "summary": "SVT:s kartläggning som publicerades den 2 januari visar att fler än 140 000 personer inte kan boka planerad folktandvård på grund av obetalda skulder.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/skane/140-000-svenskar-portade-hos-folktandvarden-professorn-chockad"
+      ]
+    }
+  ]
+}
