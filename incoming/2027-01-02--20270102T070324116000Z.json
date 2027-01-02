@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/"
+  },
+  "title": "Det som öppnar vägen",
+  "story": "Maja Dahlqvist tog hem sprinten i Tour de Skis premiär, medan påven Leo betonade fred och medmänsklighet i sitt nyårsbudskap. Kina lovade motåtgärder mot det amerikanska bilförbudet. Ett motiv om rörelse, gränser och viljan att komma vidare.",
+  "styles": [
+    "Visual allegory",
+    "Stencil art"
+  ],
+  "news": [
+    {
+      "headline": "Dahlqvist vann Tour de Ski-sprinten",
+      "summary": "Maja Dahlqvist vann den klassiska sprinten i Les Rousses på nyårsdagen, 0,15 sekunder före Linn Svahn. Loppet var den första etappen i Tour de Ski.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.svt.se/sport/langdskidor/maja-dahlqvist-vann-duell-med-linn-svahn",
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/a587d7a9-0333-41ba-9c62-b636ff65361d.pdf"
+      ]
+    },
+    {
+      "headline": "Påven vädjar om fred",
+      "summary": "På nyårsdagen, som också är katolska kyrkans världsdag för fred, betonade påven Leo medkänsla och samhörighet framför maktsträvan.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/pope-warns-against-worship-power-new-year-homily-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Kina lovar svar på bilförbud",
+      "summary": "Det kinesiska handelsministeriet sade på fredagen att Kina ska vidta motåtgärder efter den amerikanska lag som förbjuder kinesiska bilar på USA:s marknad.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+      ]
+    }
+  ]
+}
