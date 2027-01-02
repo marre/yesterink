@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-02",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regn",
+    "source": "https://wpt-a.smhi.se/weather-page/"
+  },
+  "title": "Världens olika avstånd",
+  "story": "Kriget kring Iran trappades upp ytterligare under lördagen, med oro i hela regionen. En kartläggning från SVT visar att över 140 000 personer med obetalda räkningar nekas planerad tandvård, medan Linn Svahn tog en ny svensk seger i Tour de Ski. Tre olika nyheter blir märken i en och samma världskarta.",
+  "styles": [
+    "Illustrated cartography",
+    "Pop art"
+  ],
+  "news": [
+    {
+      "headline": "Kriget i Iran eskalerar",
+      "summary": "Under lördagen fortsatte den kraftiga upptrappningen efter nya amerikansk-israeliska attacker mot Iran. Iran svarade med angrepp som även berörde andra länder i regionen.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://apnews.com/article/d9b59bdb470d0c2389b49999b4b51876",
+        "https://www.svt.se/nyheter/utrikes/experten-darfor-eskalerar-kriget-i-iran-just-nu?inlagg=a7488a372453634585f328d76f28f9fe"
+      ]
+    },
+    {
+      "headline": "Tandvård nekas vid obetalda skulder",
+      "summary": "SVT publicerade den 2 januari en kartläggning som visar att över 140 000 personer inte kan boka planerad vård hos Folktandvården på grund av obetalda räkningar. De nekas inte nödvändigtvis akut vård.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/skane/140-000-svenskar-portade-hos-folktandvarden-professorn-chockad"
+      ]
+    },
+    {
+      "headline": "Svahn vann masstarten",
+      "summary": "Linn Svahn vann den klassiska masstarten över 20 kilometer i Tour de Ski i Les Rousses, före Frida Karlsson, och övertog ledningen i touren.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://omni.se/svahn-vinner-masstarten-spurtade-ner-karlsson/a/7P5XE8",
+        "https://www.aftonbladet.se/sportbladet/a/9BEj9w/linn-svahn-vann-masstarten"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2027-01-02",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "c9ffc8f03cf961ca5b9fe623dbe5e7899c05866a780be6dfc72a0b9ba817df02",
+    "image": "editions/2027-01-02--20270102T140235822000Z/frame.bin",
+    "preview": "editions/2027-01-02--20270102T140235822000Z/art.png",
+    "edition_id": "2027-01-02--20270102T140235822000Z"
+  },
+  "image_model": "supplied"
+}
