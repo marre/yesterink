@@ -4,6 +4,64 @@
     "news_date": "2027-01-02",
     "date_label": "Lördag 2 januari 2027",
     "weather": {
+      "text": "Stockholm · 1–2 °C · Lätt regn",
+      "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+    },
+    "title": "Rörelse i nya riktningar",
+    "story": "Raka linjer och koncentriska bågar binder samman en skog, en fotbollsplan och en blomsterprocession. Tre olika förflyttningar tar form i en värld präglad av förändring och omställning.",
+    "styles": [
+      "Constructivism",
+      "Futurism"
+    ],
+    "news": [
+      {
+        "headline": "Vargjakt öppnar i fem län",
+        "summary": "Vinterns licensjakt på varg inleddes på lördagen i fem län. Länsstyrelsernas beslut omfattar totalt 72 vargar, och den rättsliga prövningen pågår ännu.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/december/licensjakt-pa-varg-2027-startar-2-januari",
+          "https://www.jaktojagare.se/kategorier/nyheter/licensjakten-pa-varg-2027-uppdatering/"
+        ]
+      },
+      {
+        "headline": "Benítez tar över Ipswich",
+        "summary": "Ipswich Town utnämnde på lördagen Rafael Benítez till ny tränare med kontrakt till sommaren 2029. Klubben ligger sist i Premier League.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://sports.yahoo.com/soccer/articles/benitez-appointed-ipswich-boss-112147722.html",
+          "https://uk.irishnews.com/sport/soccer/ipswich-appoint-rafael-benitez-as-new-manager-XUO6D5S2LZNERNZRVU7LWDBOME/"
+        ]
+      },
+      {
+        "headline": "Rosparaden redo efter ovädret",
+        "summary": "På lördagsmorgonen förberedde Pasadena sin berömda blomsterparad efter att fredagens arrangemang skjutits upp på grund av oväder. Den nya officiella starttiden var klockan 8 lokal tid den 2 januari.",
+        "event_date": "2027-01-02",
+        "sources": [
+          "https://www.cbsnews.com/losangeles/news/rose-parade-prepping-for-clear-skies-after-historic-postponement/",
+          "https://tournamentofroses.com/event/rose-parade/"
+        ]
+      }
+    ],
+    "manifest": {
+      "version": 1,
+      "date": "2027-01-02",
+      "width": 1280,
+      "height": 720,
+      "grayscale_levels": 8,
+      "format": "inkplate-gray4-v1",
+      "size": 460800,
+      "sha256": "62dde38a5db136d6362b4ce2a4e5958f944b31f76c6a76ba31e39bcdab1b36eb",
+      "image": "editions/2027-01-02--20270102T165738245000Z/frame.bin",
+      "preview": "editions/2027-01-02--20270102T165738245000Z/art.png",
+      "edition_id": "2027-01-02--20270102T165738245000Z"
+    },
+    "image_model": "supplied"
+  },
+  {
+    "date": "2027-01-02",
+    "news_date": "2027-01-02",
+    "date_label": "Lördag 2 januari 2027",
+    "weather": {
       "text": "Stockholm · 0–2 °C · Lätt regn",
       "source": "https://wpt-a.smhi.se/weather-page/"
     },
