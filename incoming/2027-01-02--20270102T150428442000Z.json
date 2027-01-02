@@ -1,0 +1,44 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-02",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regn",
+    "source": "https://wpt-a.smhi.se/weather-page/"
+  },
+  "title": "Där vägarna tar slut",
+  "story": "En vintervärld där människors och djurs rörelse begränsas av osynliga gränser. Vargens skog möter en stängd mottagning och ett flygfält där resenärerna väntar. I den målade världen blir vägarna till frågor om vem som får fortsätta.",
+  "styles": [
+    "Medieval manuscript illustration",
+    "Magical realism"
+  ],
+  "news": [
+    {
+      "headline": "Licensjakten på varg inleds",
+      "summary": "Vinterns licensjakt inleddes i fem svenska län den 2 januari. Naturvårdsverket anger att besluten omfattar sammanlagt 72 vargar. Domstolen har inte stoppat jakten i väntan på slutlig prövning.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/december/licensjakt-pa-varg-2027-startar-2-januari",
+        "https://www.jaktojagare.se/kategorier/nyheter/licensjakten-pa-varg-2027-uppdatering/",
+        "https://www.jaktjournalen.se/nyheter/dags-foer-licensjakt-pa-varg/1584258"
+      ]
+    },
+    {
+      "headline": "Tandvård nekas vid skulder",
+      "summary": "En kartläggning från SVT visar att över 140 000 personer inte kan boka planerad folktandvård på grund av obetalda skulder. Villkoren gäller inte nödvändigtvis akut vård.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/nyheter/lokalt/skane/140-000-svenskar-portade-hos-folktandvarden-professorn-chockad"
+      ]
+    },
+    {
+      "headline": "Flyg ställs in i Dubai",
+      "summary": "Emirates meddelade den 2 januari att flera avgångar ställts in till följd av den regionala konflikten. Flygbolaget arbetar med myndigheterna för att återställa trafiken.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.emirates.com/uk/english/help/travel-updates/",
+        "https://www.emirates247.com/uae/emirates-flights-update-several-flights-cancelled-check-in-at-dubai-airport-remains-temporarily-suspended/9497"
+      ]
+    }
+  ]
+}
