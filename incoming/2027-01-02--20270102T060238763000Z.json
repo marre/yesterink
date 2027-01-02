@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/"
+  },
+  "title": "Det nya årets hushållning",
+  "story": "Med årsskiftet följer nya krav på insamling av förpackningar nära svenska hem. I Storbritannien införs en generationsgräns för tobaksförsäljning. Samtidigt lyfte Finlands president Alexander Stubb i sitt nyårstal fram teknikens möjligheter och vikten av att människor inte tappar medkänslan.",
+  "styles": [
+    "Editorial satire",
+    "Nordic folk painting"
+  ],
+  "news": [
+    {
+      "headline": "Nya krav på nära återvinning",
+      "summary": "Från 1 januari ska kommunerna ha infört fastighetsnära insamling av hushållens förpackningsavfall, med vissa undantag där hämtning vid fastigheten inte är möjlig.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.naturvardsverket.se/vagledning-och-stod/producentansvar/producentansvar-for-forpackningar/kommuners-insamling-av-forpackningsavfall-fran-hushall-och-vissa-verksamheter/fastighetsnara-insamling/",
+        "https://www.svt.se/nyheter/inrikes/har-ar-de-nya-lagarna-som-borjar-galla-1-januari-2027"
+      ]
+    },
+    {
+      "headline": "Britter inför generationsgräns för tobak",
+      "summary": "Från nyårsdagen får brittiska handlare inte sälja tobak till någon född den 1 januari 2009 eller senare. Gränsen följer årskullen genom livet.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+      ]
+    },
+    {
+      "headline": "Stubb betonar teknik och medkänsla",
+      "summary": "I sitt nyårstal betonade president Alexander Stubb att teknisk utveckling kan ge Finland tillväxt, men att samhället måste värna omtanken om människor och natur.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.presidentti.fi/sv/republikens-president-alexander-stubbs-nyarstal-den-1-januari-2027/"
+      ]
+    }
+  ]
+}
