@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-02",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 1–2 °C · Lätt regn",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/stockholm/2673730"
+  },
+  "title": "Ett ögonblick av andrum",
+  "story": "En stadsgata omvandlas till ett skidspår och en blomsterprocession. Mellan stegen och hjulen står ett tomt förhandlingsbord, en påminnelse om att även världens konflikter behöver ett andrum.",
+  "styles": [
+    "Graphic novel",
+    "Charcoal drawing"
+  ],
+  "news": [
+    {
+      "headline": "Leo Johansson tog pallplats",
+      "summary": "Vid herrarnas masstart i Tour de Ski blev Leo Johansson trea efter en spurtduell. Det var hans bästa individuella placering i världscupen dittills.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.svt.se/sport/langdskidor/leo-johanssons-succe-pa-pallen-i-masstarten"
+      ]
+    },
+    {
+      "headline": "EU vädjar om Iransamtal",
+      "summary": "Europeiska rådets och kommissionens ordförande uppmanade den 2 januari alla parter att visa återhållsamhet och återgå till diplomatiska samtal om Iran.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2027/01/02/statement-by-president-costa-and-president-von-der-leyen-on-the-situation-in-the-middle-east/",
+        "https://www.reuters.com/world/middle-east/eu-says-escalation-middle-east-threatens-global-peace-urges-return-diplomacy-2027-01-02/"
+      ]
+    },
+    {
+      "headline": "Rosparaden genomförs efter stormen",
+      "summary": "Pasadenas uppskjutna nyårsparad med blomsterprydda vagnar kom igång på lördagen under ett uppehåll i det svåra ovädret.",
+      "event_date": "2027-01-02",
+      "sources": [
+        "https://www.aol.com/articles/rose-parade-underway-amid-lull-162553000.html",
+        "https://tournamentofroses.com/event/rose-parade/"
+      ]
+    }
+  ]
+}
