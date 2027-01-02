@@ -1,0 +1,42 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/q/2673730"
+  },
+  "title": "Vinterns stilla vägar",
+  "story": "Nyårsdagen präglades av kraftigt snöfall i delar av Mellansverige och trafikvarningar. I Norge visade årets nya bilstatistik att elbilar dominerar försäljningen, samtidigt som de som drabbades av branden i Crans-Montana hedrades i Valais. Ett vinterlandskap berättar om både förflyttning och stillhet.",
+  "styles": [
+    "Romantic landscape painting",
+    "Naive illustration"
+  ],
+  "news": [
+    {
+      "headline": "Snöfall stör nyårstrafiken",
+      "summary": "Kraftigt snöfall drog på nyårsdagen in över Mellansverige. SMHI varnade för halka, dålig sikt och svårframkomliga vägar i flera områden.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-trafiklaget"
+      ]
+    },
+    {
+      "headline": "Elbilar dominerar norska bilköp",
+      "summary": "Enligt norsk bilstatistik som presenterades den 1 januari var 98,2 procent av de nya bilar som såldes i Norge under 2026 helt eldrivna.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Brandoffren hedras i Valais",
+      "summary": "Anhöriga, överlevande och myndighetsföreträdare samlades i Grône den 1 januari för att hedra offren för föregående nyårs brandkatastrof i Crans-Montana.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/europe/victims-devastating-swiss-bar-fire-gather-remember-dead-one-year-2026-12-31/",
+        "https://www.crans-montana.ch/en/?idcmt=Partenaire_news_c0afc4c63820d7fc68e900ac6c7bc7cf"
+      ]
+    }
+  ]
+}
