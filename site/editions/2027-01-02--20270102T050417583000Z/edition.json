@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/?geonameid=2663036"
+  },
+  "title": "Ljus vid årets början",
+  "story": "Nyårsklockan lästes på Skansen när 2027 började. Under nyårsdagen sänkte Indien exportskatten på diesel till noll, medan stormen Eric gjorde hundratusentals franska hushåll strömlösa. Ljus och mörker möts i ett hamnlandskap där årets första vägval får form.",
+  "styles": [
+    "Graphic novel",
+    "Pointillism"
+  ],
+  "news": [
+    {
+      "headline": "Hammarsten ringde in 2027",
+      "summary": "Vid tolvslaget läste skådespelaren Gustaf Hammarsten Alfred Tennysons Nyårsklockan vid det traditionella nyårsfirandet på Skansen.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.svt.se/nyheter/inrikes/har-ringdes-2027-in"
+      ]
+    },
+    {
+      "headline": "Indien slopar dieselexportskatten",
+      "summary": "Indien sänkte på nyårsdagen sin extra skatt på dieselexport från en halv rupie per liter till noll med omedelbar verkan.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/world/india/india-cuts-windfall-tax-diesel-exports-zero-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Stormen Eric slog ut elen",
+      "summary": "Kraftiga vindar, regn och snö från stormen Eric gjorde omkring 400 000 franska hushåll strömlösa under fredagen och medförde störningar för resenärer.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2027-01-02",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "bc9de32fd843af93f5b64465e742ad352f73eb9432243562b561075c1749358f",
+    "image": "editions/2027-01-02--20270102T050417583000Z/frame.bin",
+    "preview": "editions/2027-01-02--20270102T050417583000Z/art.png",
+    "edition_id": "2027-01-02--20270102T050417583000Z"
+  },
+  "image_model": "supplied"
+}
