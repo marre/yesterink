@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/"
+  },
+  "title": "Bakom ridån",
+  "story": "PTS och Digg har förenats till Digitaliseringsmyndigheten. På ishockeyrinken förlorade Sverige mot USA i junior-VM, medan svåra vinterförhållanden försvårade räddningsarbetet efter laviner i Kashmir. Nyårsdagens berättelser förenas i ett skuggspel om samarbete och motstånd.",
+  "styles": [
+    "Shadow theatre",
+    "Art Deco"
+  ],
+  "news": [
+    {
+      "headline": "Digg och PTS blir en myndighet",
+      "summary": "Post- och telestyrelsen och Myndigheten för digital förvaltning slogs den 1 januari samman och bildade Digitaliseringsmyndigheten.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.regeringen.se/pressmeddelanden/2026/12/vid-arsskiftet-bildas-digitaliseringsmyndigheten/"
+      ]
+    },
+    {
+      "headline": "Sverige föll 2–6 mot USA",
+      "summary": "Juniorkronorna förlorade den sista gruppspelsmatchen mot USA med 2–6 och slutade trea i gruppen. Tjeckien väntar i kvartsfinal.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://omni.se/svensk-kollaps-mot-usa-i-jvm-expert-rasar-mot-domarna/a/kM3AwL"
+      ]
+    },
+    {
+      "headline": "Snö försvårar räddning i Kashmir",
+      "summary": "På nyårsdagen gjorde djup snö och sträng kyla räddningsarbetet efter laviner i indiska Kashmir svårt. Evakuering av närliggande områden fortsatte.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+      ]
+    }
+  ]
+}
