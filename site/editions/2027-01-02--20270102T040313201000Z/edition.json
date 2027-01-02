@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-02",
+  "news_date": "2027-01-01",
+  "date_label": "Lördag 2 januari 2027",
+  "weather": {
+    "text": "Stockholm · 0–2 °C · Lätt regnskur",
+    "source": "https://www.smhi.se/vader/prognoser-och-varningar/vaderprognos/"
+  },
+  "title": "Vägar genom landskapet",
+  "story": "Nya bestämmelser ger samebyar ökat inflytande över Svenska kyrkans skogsbruk i renskötselområdet. Från Brasilien rapporterar BYD ökad marknadsandel, samtidigt som Kaliforniens guvernör omvandlar 167 dödsdomar till livstidsstraff utan möjlighet till villkorlig frigivning. Olika beslut förändrar människors och samhällens framtida vägar.",
+  "styles": [
+    "Black-and-white manga",
+    "Japanese woodcut"
+  ],
+  "news": [
+    {
+      "headline": "Samebyar får större skogsinflytande",
+      "summary": "Den 1 januari började Svenska kyrkans nya regler för samverkan med berörda samebyar gälla. Skogsåtgärder inom renskötselområdet som omfattas av bestämmelserna kräver överenskommelse.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.svt.se/nyheter/sapmi/samebyar-far-storre-inflytande-over-svenska-kyrkans-skogar",
+        "https://www.svt.se/nyheter/sapmi/samebyarnas-nya-inflytande-over-kyrkans-skog-stora-forandringar?mobilmeny=1"
+      ]
+    },
+    {
+      "headline": "BYD växer i Brasilien",
+      "summary": "BYD uppgav på nyårsdagen att företaget sålde mer än dubbelt så många bilar i Brasilien under 2026 som 2025 och blev landets fjärde största biltillverkare räknat i försäljning, med 8,4 procents marknadsandel.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/"
+      ]
+    },
+    {
+      "headline": "Kalifornien omvandlar 167 dödsdomar",
+      "summary": "Guvernör Gavin Newsom omvandlade 167 dödsdomar till livstids fängelse utan villkorlig frigivning och förnyade begäran om domstolens stöd för övriga fall.",
+      "event_date": "2027-01-01",
+      "sources": [
+        "https://www.gov.ca.gov/clemency/",
+        "https://www.reuters.com/legal/government/california-governor-newsom-says-he-will-commute-sentences-167-death-row-2027-01-01/"
+      ]
+    }
+  ],
+  "manifest": {
+    "version": 1,
+    "date": "2027-01-02",
+    "width": 1280,
+    "height": 720,
+    "grayscale_levels": 8,
+    "format": "inkplate-gray4-v1",
+    "size": 460800,
+    "sha256": "6827d07a3fccd0bfc425dc43f57503c6b59d07a46f47ea740b48fe4766ad3c20",
+    "image": "editions/2027-01-02--20270102T040313201000Z/frame.bin",
+    "preview": "editions/2027-01-02--20270102T040313201000Z/art.png",
+    "edition_id": "2027-01-02--20270102T040313201000Z"
+  },
+  "image_model": "supplied"
+}
